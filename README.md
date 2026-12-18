@@ -6,7 +6,9 @@
 
 ## 下载权重
 
-百度网盘分享链接待填写。文件名为 `A105-weights-v2.zip`，SHA-256 为 `c4ce0640d1a67c5837fd9c2f54530a9619a632ea3a86dbeafa0fefbdfd75d2d2`。
+权重包 `A105-weights-v2.zip` 单独提供，新的下载地址待更新。
+
+压缩包 SHA-256 为 `c4ce0640d1a67c5837fd9c2f54530a9619a632ea3a86dbeafa0fefbdfd75d2d2`。
 
 将权重包解压到包含 server.py 的目录，合并同名文件夹。检查 cache/ecapa/embedding_model.ckpt、demo/gallery.npz 和 runs/selected/patch.pt 位于该目录下。包中包含 SpeechBrain 预训练模型和许可证、三组训练权重以及公开语音注册特征。详见[来源说明](THIRD_PARTY.md)。
 
