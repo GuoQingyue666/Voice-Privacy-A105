@@ -1,0 +1,1471 @@
+{
+  "asr": "Whisper tiny.en; English; greedy temperature 0; not paper ASR configuration",
+  "rows": [
+    {
+      "method": "clean",
+      "n": 40,
+      "wer": 0.050672182006204755,
+      "mean_stoi": 1.0
+    },
+    {
+      "method": "exp-tv",
+      "n": 40,
+      "wer": 0.19338159255429163,
+      "mean_stoi": 0.8936812517389849
+    },
+    {
+      "method": "l2",
+      "n": 40,
+      "wer": 0.2647362978283351,
+      "mean_stoi": 0.8899223443223642
+    },
+    {
+      "method": "resample-aug",
+      "n": 40,
+      "wer": 0.3112719751809721,
+      "mean_stoi": 0.8864901047358247
+    }
+  ],
+  "records": [
+    {
+      "file": "1988-147956-0026.flac",
+      "method": "clean",
+      "reference": "WE WERE SO DEEP IN THE GRASS THAT WE COULD SEE NOTHING BUT THE BLUE SKY OVER US AND THE GOLD TREE IN FRONT OF US",
+      "transcript": " We were so deep in the grass that we could see nothing but the blue sky over us and the gold tree in front of us.",
+      "edits": 0,
+      "reference_words": 26,
+      "stoi": 1.0
+    },
+    {
+      "file": "1988-147956-0026.flac",
+      "method": "exp-tv",
+      "reference": "WE WERE SO DEEP IN THE GRASS THAT WE COULD SEE NOTHING BUT THE BLUE SKY OVER US AND THE GOLD TREE IN FRONT OF US",
+      "transcript": " We were so deep in the grass that we could see on that thing with a blue sky over it and the gold tree in front of us",
+      "edits": 6,
+      "reference_words": 26,
+      "stoi": 0.8843028244235689
+    },
+    {
+      "file": "1988-147956-0026.flac",
+      "method": "l2",
+      "reference": "WE WERE SO DEEP IN THE GRASS THAT WE COULD SEE NOTHING BUT THE BLUE SKY OVER US AND THE GOLD TREE IN FRONT OF US",
+      "transcript": " We were so deep in the ground that we could see nothing but the blue sky over it and the gold tree in front of her.",
+      "edits": 3,
+      "reference_words": 26,
+      "stoi": 0.8828379788760562
+    },
+    {
+      "file": "1988-147956-0026.flac",
+      "method": "resample-aug",
+      "reference": "WE WERE SO DEEP IN THE GRASS THAT WE COULD SEE NOTHING BUT THE BLUE SKY OVER US AND THE GOLD TREE IN FRONT OF US",
+      "transcript": " We were so deep in the grass that we could see nothing but the blue sky over it and the gold tree in front of us.",
+      "edits": 1,
+      "reference_words": 26,
+      "stoi": 0.877038236491056
+    },
+    {
+      "file": "1988-147956-0028.flac",
+      "method": "clean",
+      "reference": "WHEN I CAME UP HE TOUCHED MY SHOULDER AND LOOKED SEARCHINGLY DOWN INTO MY FACE FOR SEVERAL SECONDS",
+      "transcript": " When I came up, he touched my shoulder and looked searchingly down into my face for several seconds.",
+      "edits": 0,
+      "reference_words": 18,
+      "stoi": 1.0
+    },
+    {
+      "file": "1988-147956-0028.flac",
+      "method": "exp-tv",
+      "reference": "WHEN I CAME UP HE TOUCHED MY SHOULDER AND LOOKED SEARCHINGLY DOWN INTO MY FACE FOR SEVERAL SECONDS",
+      "transcript": " When I came up, he touched my shoulder and looked searchingly down into my face for several seconds.",
+      "edits": 0,
+      "reference_words": 18,
+      "stoi": 0.8821401542757006
+    },
+    {
+      "file": "1988-147956-0028.flac",
+      "method": "l2",
+      "reference": "WHEN I CAME UP HE TOUCHED MY SHOULDER AND LOOKED SEARCHINGLY DOWN INTO MY FACE FOR SEVERAL SECONDS",
+      "transcript": " When I came up, we touched my shoulder and looked searchingly down into my face for several seconds.",
+      "edits": 1,
+      "reference_words": 18,
+      "stoi": 0.8812316312047989
+    },
+    {
+      "file": "1988-147956-0028.flac",
+      "method": "resample-aug",
+      "reference": "WHEN I CAME UP HE TOUCHED MY SHOULDER AND LOOKED SEARCHINGLY DOWN INTO MY FACE FOR SEVERAL SECONDS",
+      "transcript": " When I came up, he touched my shoulder and looked searchingly down into my face for several seconds.",
+      "edits": 0,
+      "reference_words": 18,
+      "stoi": 0.8804735598933429
+    },
+    {
+      "file": "1988-24833-0008.flac",
+      "method": "clean",
+      "reference": "I'LL BE LUCKY IF I HAVE TIME TO BREATHE",
+      "transcript": " I'll be lucky if I have time to breathe.",
+      "edits": 0,
+      "reference_words": 9,
+      "stoi": 1.0
+    },
+    {
+      "file": "1988-24833-0008.flac",
+      "method": "exp-tv",
+      "reference": "I'LL BE LUCKY IF I HAVE TIME TO BREATHE",
+      "transcript": " I'll be lucky if I have time to bring you.",
+      "edits": 2,
+      "reference_words": 9,
+      "stoi": 0.9570256781709601
+    },
+    {
+      "file": "1988-24833-0008.flac",
+      "method": "l2",
+      "reference": "I'LL BE LUCKY IF I HAVE TIME TO BREATHE",
+      "transcript": " I'll be lucky if I have time to re-wune.",
+      "edits": 2,
+      "reference_words": 9,
+      "stoi": 0.9512117580940349
+    },
+    {
+      "file": "1988-24833-0008.flac",
+      "method": "resample-aug",
+      "reference": "I'LL BE LUCKY IF I HAVE TIME TO BREATHE",
+      "transcript": " I'll be lucky if I have a member three with a member.",
+      "edits": 6,
+      "reference_words": 9,
+      "stoi": 0.958556703397067
+    },
+    {
+      "file": "1988-24833-0000.flac",
+      "method": "clean",
+      "reference": "THE TWO STRAY KITTENS GRADUALLY MAKE THEMSELVES AT HOME",
+      "transcript": " The two stray kittens gradually make themselves at home.",
+      "edits": 0,
+      "reference_words": 9,
+      "stoi": 1.0
+    },
+    {
+      "file": "1988-24833-0000.flac",
+      "method": "exp-tv",
+      "reference": "THE TWO STRAY KITTENS GRADUALLY MAKE THEMSELVES AT HOME",
+      "transcript": " The two stray kittens gradually make them slow at home.",
+      "edits": 2,
+      "reference_words": 9,
+      "stoi": 0.9388962265787822
+    },
+    {
+      "file": "1988-24833-0000.flac",
+      "method": "l2",
+      "reference": "THE TWO STRAY KITTENS GRADUALLY MAKE THEMSELVES AT HOME",
+      "transcript": " The two straight kitted gradually make them 12 at home.",
+      "edits": 3,
+      "reference_words": 9,
+      "stoi": 0.9322843070523643
+    },
+    {
+      "file": "1988-24833-0000.flac",
+      "method": "resample-aug",
+      "reference": "THE TWO STRAY KITTENS GRADUALLY MAKE THEMSELVES AT HOME",
+      "transcript": " The two straight kit and gradually make themselves at home.",
+      "edits": 3,
+      "reference_words": 9,
+      "stoi": 0.9344060752471915
+    },
+    {
+      "file": "1988-24833-0019.flac",
+      "method": "clean",
+      "reference": "I LOOK AT MY WATCH IT'S A QUARTER TO ELEVEN",
+      "transcript": " I look at my watch. It's a quarter to eleven.",
+      "edits": 0,
+      "reference_words": 10,
+      "stoi": 1.0
+    },
+    {
+      "file": "1988-24833-0019.flac",
+      "method": "exp-tv",
+      "reference": "I LOOK AT MY WATCH IT'S A QUARTER TO ELEVEN",
+      "transcript": " I look at my watch. I'm the quarter of your loving.",
+      "edits": 5,
+      "reference_words": 10,
+      "stoi": 0.9337519371750086
+    },
+    {
+      "file": "1988-24833-0019.flac",
+      "method": "l2",
+      "reference": "I LOOK AT MY WATCH IT'S A QUARTER TO ELEVEN",
+      "transcript": " I look at my watch. I'm recording for the 11.",
+      "edits": 5,
+      "reference_words": 10,
+      "stoi": 0.9199179622821728
+    },
+    {
+      "file": "1988-24833-0019.flac",
+      "method": "resample-aug",
+      "reference": "I LOOK AT MY WATCH IT'S A QUARTER TO ELEVEN",
+      "transcript": " Look at my wife.",
+      "edits": 7,
+      "reference_words": 10,
+      "stoi": 0.925247721208059
+    },
+    {
+      "file": "1993-147964-0009.flac",
+      "method": "clean",
+      "reference": "FROM UNDER THE LINING HE NOW PRODUCED A COLLECTION OF BRILLIANTLY COLORED PAPER FIGURES SEVERAL INCHES HIGH AND STIFF ENOUGH TO STAND ALONE",
+      "transcript": " From under the lining, he now produced a collection of brilliantly colored paper figures, several inches high, and stiff enough to stand alone.",
+      "edits": 0,
+      "reference_words": 23,
+      "stoi": 1.0
+    },
+    {
+      "file": "1993-147964-0009.flac",
+      "method": "exp-tv",
+      "reference": "FROM UNDER THE LINING HE NOW PRODUCED A COLLECTION OF BRILLIANTLY COLORED PAPER FIGURES SEVERAL INCHES HIGH AND STIFF ENOUGH TO STAND ALONE",
+      "transcript": " From under the lining, he now produced a collection of brilliantly colored paper figures, several inches high, and stiff enough to stand alone.",
+      "edits": 0,
+      "reference_words": 23,
+      "stoi": 0.9358163365105187
+    },
+    {
+      "file": "1993-147964-0009.flac",
+      "method": "l2",
+      "reference": "FROM UNDER THE LINING HE NOW PRODUCED A COLLECTION OF BRILLIANTLY COLORED PAPER FIGURES SEVERAL INCHES HIGH AND STIFF ENOUGH TO STAND ALONE",
+      "transcript": " From under the lining, he now produced a collection of brilliantly colored paper figures, several inches high, and stiff enough to stand alone.",
+      "edits": 0,
+      "reference_words": 23,
+      "stoi": 0.9320682644238498
+    },
+    {
+      "file": "1993-147964-0009.flac",
+      "method": "resample-aug",
+      "reference": "FROM UNDER THE LINING HE NOW PRODUCED A COLLECTION OF BRILLIANTLY COLORED PAPER FIGURES SEVERAL INCHES HIGH AND STIFF ENOUGH TO STAND ALONE",
+      "transcript": " From under the lining, we now produced a collection of brilliantly colored paper figures, several inches high, and stiff enough to stand alone.",
+      "edits": 1,
+      "reference_words": 23,
+      "stoi": 0.932003461218346
+    },
+    {
+      "file": "1993-147149-0030.flac",
+      "method": "clean",
+      "reference": "BUT THE BEST OF HER PLANS THE HOLIEST THAT WHICH IN SOME MEASURE REDEEMED THE VANITY OF THE REST WERE THOSE RELATING TO HER FATHER HER DEAR FATHER NOW OPPRESSED WITH CARE AND ALWAYS A DISHEARTENED GLOOMY PERSON",
+      "transcript": " But the best of her plans, the holiest, that which in some measure redeemed the vanity of the rest, were those relating to her father, her dear father. Now, oppressed with care and always a disheartened, gloomy person.",
+      "edits": 0,
+      "reference_words": 38,
+      "stoi": 1.0
+    },
+    {
+      "file": "1993-147149-0030.flac",
+      "method": "exp-tv",
+      "reference": "BUT THE BEST OF HER PLANS THE HOLIEST THAT WHICH IN SOME MEASURE REDEEMED THE VANITY OF THE REST WERE THOSE RELATING TO HER FATHER HER DEAR FATHER NOW OPPRESSED WITH CARE AND ALWAYS A DISHEARTENED GLOOMY PERSON",
+      "transcript": " But the best of her plans, the holiest, that which in some measure redeemed the vanity of the rest, were those relating to her father, her dear father. Now, oppressed with care and always a disheartened gloomy person.",
+      "edits": 0,
+      "reference_words": 38,
+      "stoi": 0.9170263606207617
+    },
+    {
+      "file": "1993-147149-0030.flac",
+      "method": "l2",
+      "reference": "BUT THE BEST OF HER PLANS THE HOLIEST THAT WHICH IN SOME MEASURE REDEEMED THE VANITY OF THE REST WERE THOSE RELATING TO HER FATHER HER DEAR FATHER NOW OPPRESSED WITH CARE AND ALWAYS A DISHEARTENED GLOOMY PERSON",
+      "transcript": " But the best of our plans, the holiest, that which in some measure redeemed the vanity of the rest, were those relating to her father, her dear father. Now, oppressed with care and always a disheartened gloomy person.",
+      "edits": 1,
+      "reference_words": 38,
+      "stoi": 0.9127882003272176
+    },
+    {
+      "file": "1993-147149-0030.flac",
+      "method": "resample-aug",
+      "reference": "BUT THE BEST OF HER PLANS THE HOLIEST THAT WHICH IN SOME MEASURE REDEEMED THE VANITY OF THE REST WERE THOSE RELATING TO HER FATHER HER DEAR FATHER NOW OPPRESSED WITH CARE AND ALWAYS A DISHEARTENED GLOOMY PERSON",
+      "transcript": " But the best of her plans, the holiest, that which in some measure redeemed the vanity of the rest, were those relating to her father, her dear father. Now, oppressed with care and would always disheartened loony personally.",
+      "edits": 4,
+      "reference_words": 38,
+      "stoi": 0.9026860372700375
+    },
+    {
+      "file": "1993-147149-0014.flac",
+      "method": "clean",
+      "reference": "THEN ALICE BROKE THE SILENCE BY SAYING",
+      "transcript": " then Alice broke the silence by saying.",
+      "edits": 0,
+      "reference_words": 7,
+      "stoi": 1.0
+    },
+    {
+      "file": "1993-147149-0014.flac",
+      "method": "exp-tv",
+      "reference": "THEN ALICE BROKE THE SILENCE BY SAYING",
+      "transcript": " Then Alice broke the silence by saying...",
+      "edits": 0,
+      "reference_words": 7,
+      "stoi": 0.8818494118114778
+    },
+    {
+      "file": "1993-147149-0014.flac",
+      "method": "l2",
+      "reference": "THEN ALICE BROKE THE SILENCE BY SAYING",
+      "transcript": " Then Alice broke the silence by saying...",
+      "edits": 0,
+      "reference_words": 7,
+      "stoi": 0.878830092020788
+    },
+    {
+      "file": "1993-147149-0014.flac",
+      "method": "resample-aug",
+      "reference": "THEN ALICE BROKE THE SILENCE BY SAYING",
+      "transcript": " Then Alice broke the silence by saying...",
+      "edits": 0,
+      "reference_words": 7,
+      "stoi": 0.8792980392682642
+    },
+    {
+      "file": "1993-147149-0025.flac",
+      "method": "clean",
+      "reference": "I THINK I CANNOT GO RIGHT FOR I EITHER CHECK MYSELF TILL I'M DOWNRIGHT CROSS TO HIM OR ELSE I SPEAK JUST NATURAL AND THAT'S TOO KIND AND TENDER BY HALF",
+      "transcript": " I think I cannot go right, where I either check myself till I'm down right cross to him, or else I speak just natural, and that's too kind and tender by half.",
+      "edits": 3,
+      "reference_words": 31,
+      "stoi": 1.0
+    },
+    {
+      "file": "1993-147149-0025.flac",
+      "method": "exp-tv",
+      "reference": "I THINK I CANNOT GO RIGHT FOR I EITHER CHECK MYSELF TILL I'M DOWNRIGHT CROSS TO HIM OR ELSE I SPEAK JUST NATURAL AND THAT'S TOO KIND AND TENDER BY HALF",
+      "transcript": " I think I cannot go right, where I either check myself, till I'm down right across to him, or else I speak just natural, then that's to kind and tender by half.",
+      "edits": 6,
+      "reference_words": 31,
+      "stoi": 0.9120353567557695
+    },
+    {
+      "file": "1993-147149-0025.flac",
+      "method": "l2",
+      "reference": "I THINK I CANNOT GO RIGHT FOR I EITHER CHECK MYSELF TILL I'M DOWNRIGHT CROSS TO HIM OR ELSE I SPEAK JUST NATURAL AND THAT'S TOO KIND AND TENDER BY HALF",
+      "transcript": " I think I cannot go right, where I either check myself, till I'm down right cross to him, or else I speak just natural, then that's too kind and tender by half.",
+      "edits": 4,
+      "reference_words": 31,
+      "stoi": 0.9100477852985922
+    },
+    {
+      "file": "1993-147149-0025.flac",
+      "method": "resample-aug",
+      "reference": "I THINK I CANNOT GO RIGHT FOR I EITHER CHECK MYSELF TILL I'M DOWNRIGHT CROSS TO HIM OR ELSE I SPEAK JUST NATURAL AND THAT'S TOO KIND AND TENDER BY HALF",
+      "transcript": " I think I cannot go right, where I either check myself until I'm down right across to him, or else I speak just natural when that's to kind and tender by half.",
+      "edits": 7,
+      "reference_words": 31,
+      "stoi": 0.9080131145722699
+    },
+    {
+      "file": "1993-147965-0001.flac",
+      "method": "clean",
+      "reference": "MORNING PRAYERS WERE LONGER THAN USUAL",
+      "transcript": " Morning prayers were longer than usual.",
+      "edits": 0,
+      "reference_words": 6,
+      "stoi": 1.0
+    },
+    {
+      "file": "1993-147965-0001.flac",
+      "method": "exp-tv",
+      "reference": "MORNING PRAYERS WERE LONGER THAN USUAL",
+      "transcript": " Learning prayers were longer than usual.",
+      "edits": 1,
+      "reference_words": 6,
+      "stoi": 0.92196772244953
+    },
+    {
+      "file": "1993-147965-0001.flac",
+      "method": "l2",
+      "reference": "MORNING PRAYERS WERE LONGER THAN USUAL",
+      "transcript": " Learning players were longer than usual.",
+      "edits": 2,
+      "reference_words": 6,
+      "stoi": 0.9198975382581847
+    },
+    {
+      "file": "1993-147965-0001.flac",
+      "method": "resample-aug",
+      "reference": "MORNING PRAYERS WERE LONGER THAN USUAL",
+      "transcript": " morning prayers for long with the mutual.",
+      "edits": 5,
+      "reference_words": 6,
+      "stoi": 0.9112709209760473
+    },
+    {
+      "file": "2078-142845-0049.flac",
+      "method": "clean",
+      "reference": "ILLUSTRATION RUSKS",
+      "transcript": " illustration, rusks.",
+      "edits": 0,
+      "reference_words": 2,
+      "stoi": 1.0
+    },
+    {
+      "file": "2078-142845-0049.flac",
+      "method": "exp-tv",
+      "reference": "ILLUSTRATION RUSKS",
+      "transcript": " illustration, rusts.",
+      "edits": 1,
+      "reference_words": 2,
+      "stoi": 0.7864460034220014
+    },
+    {
+      "file": "2078-142845-0049.flac",
+      "method": "l2",
+      "reference": "ILLUSTRATION RUSKS",
+      "transcript": " illustration rusts",
+      "edits": 1,
+      "reference_words": 2,
+      "stoi": 0.7926932091857213
+    },
+    {
+      "file": "2078-142845-0049.flac",
+      "method": "resample-aug",
+      "reference": "ILLUSTRATION RUSKS",
+      "transcript": " illustration, rust.",
+      "edits": 1,
+      "reference_words": 2,
+      "stoi": 0.7830691455748392
+    },
+    {
+      "file": "2078-142845-0015.flac",
+      "method": "clean",
+      "reference": "MODE BOIL THE RICE IN WATER UNTIL IT IS QUITE TENDER POUR OFF THE WATER AND PUT THE RICE BEFORE IT IS COLD TO THE FLOUR",
+      "transcript": " Mode. Boil the rice and water until it is quite tender. Pour off the water and put the rice before it is cold to the flour.",
+      "edits": 1,
+      "reference_words": 26,
+      "stoi": 1.0
+    },
+    {
+      "file": "2078-142845-0015.flac",
+      "method": "exp-tv",
+      "reference": "MODE BOIL THE RICE IN WATER UNTIL IT IS QUITE TENDER POUR OFF THE WATER AND PUT THE RICE BEFORE IT IS COLD TO THE FLOUR",
+      "transcript": " Mode. Oil the rice and water until it is quite tender. Pour off the water and put the rice before it is cold to the flour.",
+      "edits": 2,
+      "reference_words": 26,
+      "stoi": 0.838915657972121
+    },
+    {
+      "file": "2078-142845-0015.flac",
+      "method": "l2",
+      "reference": "MODE BOIL THE RICE IN WATER UNTIL IT IS QUITE TENDER POUR OFF THE WATER AND PUT THE RICE BEFORE IT IS COLD TO THE FLOUR",
+      "transcript": " Mode. Oil the rice and water until it is quite tender. Pour off the water and put the rice before it is cold to the flour.",
+      "edits": 2,
+      "reference_words": 26,
+      "stoi": 0.8283143257040405
+    },
+    {
+      "file": "2078-142845-0015.flac",
+      "method": "resample-aug",
+      "reference": "MODE BOIL THE RICE IN WATER UNTIL IT IS QUITE TENDER POUR OFF THE WATER AND PUT THE RICE BEFORE IT IS COLD TO THE FLOUR",
+      "transcript": " Boil the rice in water until it is quite tender. Pour off the water and put the rice before it is clear to the flour.",
+      "edits": 2,
+      "reference_words": 26,
+      "stoi": 0.8265276641311315
+    },
+    {
+      "file": "2078-142845-0005.flac",
+      "method": "clean",
+      "reference": "NEXT TAKE EITHER A LARGE TABLESPOONFUL OF BREWER'S YEAST WHICH HAS BEEN RENDERED SOLID BY MIXING IT WITH PLENTY OF COLD WATER AND LETTING IT AFTERWARDS STAND TO SETTLE FOR A DAY AND NIGHT OR NEARLY AN OUNCE OF GERMAN YEAST PUT IT INTO A LARGE BASIN AND PROCEED TO MIX IT SO THAT IT SHALL BE AS SMOOTH AS CREAM WITH THREE QUARTERS PINT OF WARM MILK AND WATER OR WITH WATER ONLY THOUGH EVEN A VERY LITTLE MILK WILL MUCH IMPROVE THE BREAD",
+      "transcript": " Next, take either a large tablespoon full of brewer's yeast, which has been rendered solid by mixing it with plenty of cold water, and letting it afterwards stand to settle for a day and night, or nearly an ounce of German yeast. Put it into a large basin and proceed to mix it so that it shall be as smooth as cream, with three-quarter pint of warm milk and water, or with water only. So even a very little milk will much improve the bread.",
+      "edits": 4,
+      "reference_words": 85,
+      "stoi": 1.0
+    },
+    {
+      "file": "2078-142845-0005.flac",
+      "method": "exp-tv",
+      "reference": "NEXT TAKE EITHER A LARGE TABLESPOONFUL OF BREWER'S YEAST WHICH HAS BEEN RENDERED SOLID BY MIXING IT WITH PLENTY OF COLD WATER AND LETTING IT AFTERWARDS STAND TO SETTLE FOR A DAY AND NIGHT OR NEARLY AN OUNCE OF GERMAN YEAST PUT IT INTO A LARGE BASIN AND PROCEED TO MIX IT SO THAT IT SHALL BE AS SMOOTH AS CREAM WITH THREE QUARTERS PINT OF WARM MILK AND WATER OR WITH WATER ONLY THOUGH EVEN A VERY LITTLE MILK WILL MUCH IMPROVE THE BREAD",
+      "transcript": " Next, take either a large tablespoon full of burge yeast, which has been rendered solid by mixing it with plenty of cold water, and letting it afterward stand to settle for a day and night, or nearly an ounce of German yeast. Put it into a large basin and proceed to mix it so that it shall be as smooth as cream, with ¾ pint of warm milk and water, or with water only. though even a very little mill will much improve the bread.",
+      "edits": 7,
+      "reference_words": 85,
+      "stoi": 0.8958653717934457
+    },
+    {
+      "file": "2078-142845-0005.flac",
+      "method": "l2",
+      "reference": "NEXT TAKE EITHER A LARGE TABLESPOONFUL OF BREWER'S YEAST WHICH HAS BEEN RENDERED SOLID BY MIXING IT WITH PLENTY OF COLD WATER AND LETTING IT AFTERWARDS STAND TO SETTLE FOR A DAY AND NIGHT OR NEARLY AN OUNCE OF GERMAN YEAST PUT IT INTO A LARGE BASIN AND PROCEED TO MIX IT SO THAT IT SHALL BE AS SMOOTH AS CREAM WITH THREE QUARTERS PINT OF WARM MILK AND WATER OR WITH WATER ONLY THOUGH EVEN A VERY LITTLE MILK WILL MUCH IMPROVE THE BREAD",
+      "transcript": " Next take either a large tablespoon full of burge yeast, which has been rendered solid by mixing it with plenty of cold water, and letting it afterwards stand to settle for a day and night, or nearly an ounce of German yeast. Put it into a large basin and proceed to mix it so that it shall be as smooth as cream, with ¾ pint of warm milk and water, or with water only. Though even a very little milk will much improve the bread.",
+      "edits": 5,
+      "reference_words": 85,
+      "stoi": 0.8894754811193503
+    },
+    {
+      "file": "2078-142845-0005.flac",
+      "method": "resample-aug",
+      "reference": "NEXT TAKE EITHER A LARGE TABLESPOONFUL OF BREWER'S YEAST WHICH HAS BEEN RENDERED SOLID BY MIXING IT WITH PLENTY OF COLD WATER AND LETTING IT AFTERWARDS STAND TO SETTLE FOR A DAY AND NIGHT OR NEARLY AN OUNCE OF GERMAN YEAST PUT IT INTO A LARGE BASIN AND PROCEED TO MIX IT SO THAT IT SHALL BE AS SMOOTH AS CREAM WITH THREE QUARTERS PINT OF WARM MILK AND WATER OR WITH WATER ONLY THOUGH EVEN A VERY LITTLE MILK WILL MUCH IMPROVE THE BREAD",
+      "transcript": " Next take either a large tablespoon full of bersie yeast, which has been rendered solid by mixing it with plenty of cold water, and letting it afterwards stand to settle for a day and night. Or nearly an ounce of German mules. Put it into a large basin and proceed to mix it so that it shall be as smooth as cream, with ¾ pint of warm milk and water, or with water only. So even a very little mill will much improve the brand.",
+      "edits": 9,
+      "reference_words": 85,
+      "stoi": 0.8899011167788569
+    },
+    {
+      "file": "2078-142845-0013.flac",
+      "method": "clean",
+      "reference": "A YELLOW VARIETY CALLED GOLDEN MILLET IS SOLD IN THE GROCERS SHOPS FOR MAKING PUDDINGS AND IS VERY DELICATE AND WHOLESOME",
+      "transcript": " A yellow variety called golden millet is sold in the grocer's shops for making puttings and is very delicate and wholesome.",
+      "edits": 2,
+      "reference_words": 21,
+      "stoi": 1.0
+    },
+    {
+      "file": "2078-142845-0013.flac",
+      "method": "exp-tv",
+      "reference": "A YELLOW VARIETY CALLED GOLDEN MILLET IS SOLD IN THE GROCERS SHOPS FOR MAKING PUDDINGS AND IS VERY DELICATE AND WHOLESOME",
+      "transcript": " A yellow variety called golden millet is sold in the grocer shops for making hoodings and is very delicate and wholesome.",
+      "edits": 2,
+      "reference_words": 21,
+      "stoi": 0.8693717600278323
+    },
+    {
+      "file": "2078-142845-0013.flac",
+      "method": "l2",
+      "reference": "A YELLOW VARIETY CALLED GOLDEN MILLET IS SOLD IN THE GROCERS SHOPS FOR MAKING PUDDINGS AND IS VERY DELICATE AND WHOLESOME",
+      "transcript": " A yellow variety called golden-elet is sold in the grocer's shops for making pudding and is very delicate and wholesome.",
+      "edits": 3,
+      "reference_words": 21,
+      "stoi": 0.8613100412217398
+    },
+    {
+      "file": "2078-142845-0013.flac",
+      "method": "resample-aug",
+      "reference": "A YELLOW VARIETY CALLED GOLDEN MILLET IS SOLD IN THE GROCERS SHOPS FOR MAKING PUDDINGS AND IS VERY DELICATE AND WHOLESOME",
+      "transcript": " A yellow variety called golden millet is sold in the grocer shops for making pudding and is very delicate and wholesome.",
+      "edits": 2,
+      "reference_words": 21,
+      "stoi": 0.862838798536687
+    },
+    {
+      "file": "2078-142845-0008.flac",
+      "method": "clean",
+      "reference": "TURN IT THEN ON TO A PASTE BOARD OR VERY CLEAN DRESSER AND WITH A LARGE SHARP KNIFE DIVIDE IT IN TWO MAKE IT UP QUICKLY INTO LOAVES AND DISPATCH IT TO THE OVEN MAKE ONE OR TWO INCISIONS ACROSS THE TOPS OF THE LOAVES AS THEY WILL RISE MORE EASILY IF THIS BE DONE",
+      "transcript": " Turn it then onto a paste board or very clean dresser, and with a large sharp knife divided in two. Make it up quickly into loaves and dispatch it to the oven. Make one or two incisions across the top of the loaves as they will rise more easily if this be done.",
+      "edits": 5,
+      "reference_words": 55,
+      "stoi": 1.0
+    },
+    {
+      "file": "2078-142845-0008.flac",
+      "method": "exp-tv",
+      "reference": "TURN IT THEN ON TO A PASTE BOARD OR VERY CLEAN DRESSER AND WITH A LARGE SHARP KNIFE DIVIDE IT IN TWO MAKE IT UP QUICKLY INTO LOAVES AND DISPATCH IT TO THE OVEN MAKE ONE OR TWO INCISIONS ACROSS THE TOPS OF THE LOAVES AS THEY WILL RISE MORE EASILY IF THIS BE DONE",
+      "transcript": " Turn it then onto a paste board or very clean dresser, and with a large sharp knife divided in two. Make it up quickly in the loaves and dispatch it to the oven. Make one or two incisions across the top of the loaves as they will rise more easily if this be done.",
+      "edits": 7,
+      "reference_words": 55,
+      "stoi": 0.933184243801911
+    },
+    {
+      "file": "2078-142845-0008.flac",
+      "method": "l2",
+      "reference": "TURN IT THEN ON TO A PASTE BOARD OR VERY CLEAN DRESSER AND WITH A LARGE SHARP KNIFE DIVIDE IT IN TWO MAKE IT UP QUICKLY INTO LOAVES AND DISPATCH IT TO THE OVEN MAKE ONE OR TWO INCISIONS ACROSS THE TOPS OF THE LOAVES AS THEY WILL RISE MORE EASILY IF THIS BE DONE",
+      "transcript": " Turn it down onto a pace board or very clean dresser and with a large sharp knife divided in two. Make it up quickly and to low and dispatch it to the oven. Make one or two incisions across the top of the low as they will rise more easily if this be done.",
+      "edits": 11,
+      "reference_words": 55,
+      "stoi": 0.9277650195946281
+    },
+    {
+      "file": "2078-142845-0008.flac",
+      "method": "resample-aug",
+      "reference": "TURN IT THEN ON TO A PASTE BOARD OR VERY CLEAN DRESSER AND WITH A LARGE SHARP KNIFE DIVIDE IT IN TWO MAKE IT UP QUICKLY INTO LOAVES AND DISPATCH IT TO THE OVEN MAKE ONE OR TWO INCISIONS ACROSS THE TOPS OF THE LOAVES AS THEY WILL RISE MORE EASILY IF THIS BE DONE",
+      "transcript": " Turn it then onto a paste board or very clean dresser, and with a large sharp knife divided in two. Make it up quickly in the loaves and dispatch it to the oven. Make one or two incisions across the top of the loaves as they will rise more easily if this be done.",
+      "edits": 7,
+      "reference_words": 55,
+      "stoi": 0.921688475246458
+    },
+    {
+      "file": "2803-154328-0022.flac",
+      "method": "clean",
+      "reference": "ROUND HIS BODY WAS ROLLED A LONG COIL OF FLAX ROPE",
+      "transcript": " Round his body was rolled along, coil a flax rope.",
+      "edits": 3,
+      "reference_words": 11,
+      "stoi": 1.0
+    },
+    {
+      "file": "2803-154328-0022.flac",
+      "method": "exp-tv",
+      "reference": "ROUND HIS BODY WAS ROLLED A LONG COIL OF FLAX ROPE",
+      "transcript": " Round and body to grow the long oil of black growth.",
+      "edits": 7,
+      "reference_words": 11,
+      "stoi": 0.8691422195794023
+    },
+    {
+      "file": "2803-154328-0022.flac",
+      "method": "l2",
+      "reference": "ROUND HIS BODY WAS ROLLED A LONG COIL OF FLAX ROPE",
+      "transcript": " Round 2 bodies with roll from long oil, a flat roll.",
+      "edits": 9,
+      "reference_words": 11,
+      "stoi": 0.8514295134077114
+    },
+    {
+      "file": "2803-154328-0022.flac",
+      "method": "resample-aug",
+      "reference": "ROUND HIS BODY WAS ROLLED A LONG COIL OF FLAX ROPE",
+      "transcript": " Round his body with rolling more oil, a flat rope.",
+      "edits": 7,
+      "reference_words": 11,
+      "stoi": 0.8623603982130743
+    },
+    {
+      "file": "2803-161169-0011.flac",
+      "method": "clean",
+      "reference": "WHAT SHOULD WE HAVE DONE IF EVERYBODY HAD KEPT ON BURNING WOOD TO THIS DAY",
+      "transcript": " What should we have done if everybody had kept on burning wood to this day?",
+      "edits": 0,
+      "reference_words": 15,
+      "stoi": 1.0
+    },
+    {
+      "file": "2803-161169-0011.flac",
+      "method": "exp-tv",
+      "reference": "WHAT SHOULD WE HAVE DONE IF EVERYBODY HAD KEPT ON BURNING WOOD TO THIS DAY",
+      "transcript": " What should we have done if everybody had kept on burning wood in the day?",
+      "edits": 2,
+      "reference_words": 15,
+      "stoi": 0.9290740755219976
+    },
+    {
+      "file": "2803-161169-0011.flac",
+      "method": "l2",
+      "reference": "WHAT SHOULD WE HAVE DONE IF EVERYBODY HAD KEPT ON BURNING WOOD TO THIS DAY",
+      "transcript": " What did we have done if everybody had kept that burning wood today?",
+      "edits": 5,
+      "reference_words": 15,
+      "stoi": 0.9202767728889254
+    },
+    {
+      "file": "2803-161169-0011.flac",
+      "method": "resample-aug",
+      "reference": "WHAT SHOULD WE HAVE DONE IF EVERYBODY HAD KEPT ON BURNING WOOD TO THIS DAY",
+      "transcript": " What should we have done if everybody might have some burning wood within a daily?",
+      "edits": 6,
+      "reference_words": 15,
+      "stoi": 0.9263702413852201
+    },
+    {
+      "file": "2803-154328-0015.flac",
+      "method": "clean",
+      "reference": "WILSON AND OLBINETT JOINED THEIR COMPANIONS AND ALL UNITED TO DIG THROUGH THE WALL JOHN WITH HIS DAGGER THE OTHERS WITH STONES TAKEN FROM THE GROUND OR WITH THEIR NAILS WHILE MULRADY STRETCHED ALONG THE GROUND WATCHED THE NATIVE GUARD THROUGH A CREVICE OF THE MATTING",
+      "transcript": " Wilson and Obanette joined their companions, and all united to dig through the wall. John with his dagger, the others with stones taken from the ground, or with their nails, while Moulrati stretched along the ground, watched the native guard to a crevice of the",
+      "edits": 4,
+      "reference_words": 46,
+      "stoi": 1.0
+    },
+    {
+      "file": "2803-154328-0015.flac",
+      "method": "exp-tv",
+      "reference": "WILSON AND OLBINETT JOINED THEIR COMPANIONS AND ALL UNITED TO DIG THROUGH THE WALL JOHN WITH HIS DAGGER THE OTHERS WITH STONES TAKEN FROM THE GROUND OR WITH THEIR NAILS WHILE MULRADY STRETCHED ALONG THE GROUND WATCHED THE NATIVE GUARD THROUGH A CREVICE OF THE MATTING",
+      "transcript": " Wilson and Obanette join their companion in all United to take through the wall John with the dagger the others with stone taking from the ground or with their nails while more radding threat to long the ground watch the native guard for a for a privilege of the madly.",
+      "edits": 19,
+      "reference_words": 46,
+      "stoi": 0.879003768610644
+    },
+    {
+      "file": "2803-154328-0015.flac",
+      "method": "l2",
+      "reference": "WILSON AND OLBINETT JOINED THEIR COMPANIONS AND ALL UNITED TO DIG THROUGH THE WALL JOHN WITH HIS DAGGER THE OTHERS WITH STONES TAKEN FROM THE GROUND OR WITH THEIR NAILS WHILE MULRADY STRETCHED ALONG THE GROUND WATCHED THE NATIVE GUARD THROUGH A CREVICE OF THE MATTING",
+      "transcript": " Welcome and open at join their companions and all united to take through the wall. John with dagger, the other with stone taking from the ground, or with the nail, while all radding threat along the ground, what the native guard for a privilege of the mabbi.",
+      "edits": 18,
+      "reference_words": 46,
+      "stoi": 0.8710723820247538
+    },
+    {
+      "file": "2803-154328-0015.flac",
+      "method": "resample-aug",
+      "reference": "WILSON AND OLBINETT JOINED THEIR COMPANIONS AND ALL UNITED TO DIG THROUGH THE WALL JOHN WITH HIS DAGGER THE OTHERS WITH STONES TAKEN FROM THE GROUND OR WITH THEIR NAILS WHILE MULRADY STRETCHED ALONG THE GROUND WATCHED THE NATIVE GUARD THROUGH A CREVICE OF THE MATTING",
+      "transcript": " Welcome and over now join their companion. In all United, to take through the wall. John with me, bagger. The others with stones take me from the ground. Or with their nails. While we're ready, correct along the ground. Watch the native guard, whoever's coming mad at me.",
+      "edits": 21,
+      "reference_words": 46,
+      "stoi": 0.8735815424834763
+    },
+    {
+      "file": "2803-154328-0017.flac",
+      "method": "clean",
+      "reference": "DID THEY KNOW OF THE EXISTENCE OF THE PRISONERS OR WAS IT SOME PRIVATE ENTERPRISE THAT LED TO THE UNDERTAKING",
+      "transcript": " Did they know the existence of the prisoners or was it some private enterprise that led to the undertaking?",
+      "edits": 1,
+      "reference_words": 20,
+      "stoi": 1.0
+    },
+    {
+      "file": "2803-154328-0017.flac",
+      "method": "exp-tv",
+      "reference": "DID THEY KNOW OF THE EXISTENCE OF THE PRISONERS OR WAS IT SOME PRIVATE ENTERPRISE THAT LED TO THE UNDERTAKING",
+      "transcript": " Did they know that the systems of the prisoners are what are some private enterprise that let the entertain take them?",
+      "edits": 10,
+      "reference_words": 20,
+      "stoi": 0.8559337985087256
+    },
+    {
+      "file": "2803-154328-0017.flac",
+      "method": "l2",
+      "reference": "DID THEY KNOW OF THE EXISTENCE OF THE PRISONERS OR WAS IT SOME PRIVATE ENTERPRISE THAT LED TO THE UNDERTAKING",
+      "transcript": " Did they know the difference of the protein or would it not have been entered? That led the amplitude.",
+      "edits": 10,
+      "reference_words": 20,
+      "stoi": 0.8461615180958593
+    },
+    {
+      "file": "2803-154328-0017.flac",
+      "method": "resample-aug",
+      "reference": "DID THEY KNOW OF THE EXISTENCE OF THE PRISONERS OR WAS IT SOME PRIVATE ENTERPRISE THAT LED TO THE UNDERTAKING",
+      "transcript": " Because he knows if he's a prisoner or was it surprising enterprise that we let him be under the pit?",
+      "edits": 17,
+      "reference_words": 20,
+      "stoi": 0.8458206326072943
+    },
+    {
+      "file": "2803-161169-0004.flac",
+      "method": "clean",
+      "reference": "THE ENTRANCE IS LIGHT BECAUSE IT OPENS SO WIDE BUT WE CAN SEE THAT THE FLOOR SLOPES DOWNWARD AND THE WAY LOOKS DARK AND NARROW BEFORE US",
+      "transcript": " The entrance is light because it opens so wide But we can see that the floor slopes downward and the way looks dark and narrow before us",
+      "edits": 0,
+      "reference_words": 27,
+      "stoi": 1.0
+    },
+    {
+      "file": "2803-161169-0004.flac",
+      "method": "exp-tv",
+      "reference": "THE ENTRANCE IS LIGHT BECAUSE IT OPENS SO WIDE BUT WE CAN SEE THAT THE FLOOR SLOPES DOWNWARD AND THE WAY LOOKS DARK AND NARROW BEFORE US",
+      "transcript": " Be angry and too light because it opens so wide But we can see you that the floor is slow downward And the way of dark and narrow can form",
+      "edits": 10,
+      "reference_words": 27,
+      "stoi": 0.8422234882048738
+    },
+    {
+      "file": "2803-161169-0004.flac",
+      "method": "l2",
+      "reference": "THE ENTRANCE IS LIGHT BECAUSE IT OPENS SO WIDE BUT WE CAN SEE THAT THE FLOOR SLOPES DOWNWARD AND THE WAY LOOKS DARK AND NARROW BEFORE US",
+      "transcript": " We end them to light, we cut them open to the wide, but we can feed the floor to a downward, and the wave of dark and narrow to the floor.",
+      "edits": 19,
+      "reference_words": 27,
+      "stoi": 0.8313662393275412
+    },
+    {
+      "file": "2803-161169-0004.flac",
+      "method": "resample-aug",
+      "reference": "THE ENTRANCE IS LIGHT BECAUSE IT OPENS SO WIDE BUT WE CAN SEE THAT THE FLOOR SLOPES DOWNWARD AND THE WAY LOOKS DARK AND NARROW BEFORE US",
+      "transcript": " The end of the life, because it's open, so wise, but we can see that the floor flows downward and the wave is dark and narrow in the form.",
+      "edits": 13,
+      "reference_words": 27,
+      "stoi": 0.8354048108636282
+    },
+    {
+      "file": "2902-9006-0005.flac",
+      "method": "clean",
+      "reference": "JULIAN'S LAST ATTEMPT TO RESTORE PAGANISM BY IMPERIAL INFLUENCE HAD ONLY PROVED THAT THE OLD FAITH HAD LOST ALL HOLD UPON THE HEARTS OF THE MASSES AT HIS DEATH THE GREAT TIDE WAVE OF NEW OPINION ROLLED ON UNCHECKED AND THE RULERS OF EARTH WERE FAIN TO SWIM WITH THE STREAM TO ACCEPT IN WORDS AT LEAST THE CHURCH'S LAWS AS THEIRS TO ACKNOWLEDGE A KING OF KINGS TO WHOM EVEN THEY OWED HOMAGE AND OBEDIENCE AND TO CALL THEIR OWN SLAVES THEIR POORER BRETHREN AND OFTEN TOO THEIR SPIRITUAL SUPERIORS",
+      "transcript": " Julian's last attempt to restore paganism by imperial influence had only proved that the old faith had lost all hold upon the hearts of the masses. At his death the great tide wave of new opinion rolled on unchecked and the rulers of earth were feigned to swim with the stream. To accept, in words at least, the church's laws is theirs. To acknowledge a king of kings to whom even they owed homage and obedience, and to call their own slaves their poorer brethren, and often to their spiritual superiors.",
+      "edits": 3,
+      "reference_words": 91,
+      "stoi": 1.0
+    },
+    {
+      "file": "2902-9006-0005.flac",
+      "method": "exp-tv",
+      "reference": "JULIAN'S LAST ATTEMPT TO RESTORE PAGANISM BY IMPERIAL INFLUENCE HAD ONLY PROVED THAT THE OLD FAITH HAD LOST ALL HOLD UPON THE HEARTS OF THE MASSES AT HIS DEATH THE GREAT TIDE WAVE OF NEW OPINION ROLLED ON UNCHECKED AND THE RULERS OF EARTH WERE FAIN TO SWIM WITH THE STREAM TO ACCEPT IN WORDS AT LEAST THE CHURCH'S LAWS AS THEIRS TO ACKNOWLEDGE A KING OF KINGS TO WHOM EVEN THEY OWED HOMAGE AND OBEDIENCE AND TO CALL THEIR OWN SLAVES THEIR POORER BRETHREN AND OFTEN TOO THEIR SPIRITUAL SUPERIORS",
+      "transcript": " Julian's last attempt to restore paganism by imperial influence had only proved that the Old Faith had lost all fold upon the hearts in the masses. At his death, a great tied wave of New opinion rolled on unchecked, and the rulers of Earth were famed to swim with the Stream, to accept and worded the Church's laws as theirs, to acknowledge a king of kings to whom even they owed homage and obedience, and to call their own slaves their poor brethren, and often to their spiritual experience.",
+      "edits": 12,
+      "reference_words": 91,
+      "stoi": 0.8907146021359186
+    },
+    {
+      "file": "2902-9006-0005.flac",
+      "method": "l2",
+      "reference": "JULIAN'S LAST ATTEMPT TO RESTORE PAGANISM BY IMPERIAL INFLUENCE HAD ONLY PROVED THAT THE OLD FAITH HAD LOST ALL HOLD UPON THE HEARTS OF THE MASSES AT HIS DEATH THE GREAT TIDE WAVE OF NEW OPINION ROLLED ON UNCHECKED AND THE RULERS OF EARTH WERE FAIN TO SWIM WITH THE STREAM TO ACCEPT IN WORDS AT LEAST THE CHURCH'S LAWS AS THEIRS TO ACKNOWLEDGE A KING OF KINGS TO WHOM EVEN THEY OWED HOMAGE AND OBEDIENCE AND TO CALL THEIR OWN SLAVES THEIR POORER BRETHREN AND OFTEN TOO THEIR SPIRITUAL SUPERIORS",
+      "transcript": " Julian's last attempt to restore paganism by imperial influence had only proved that the old day had lost all toll but on the heart of the masses. At his death, a great hide wave of new opinion rolled on unchecked and the rulers of Earth would fame to swim with the stream to accept and worded it, the church's laws was there to acknowledge a king of kings to whom even they owed homage and to call their own slaves and off the two very spiritual.",
+      "edits": 25,
+      "reference_words": 91,
+      "stoi": 0.8879921352363247
+    },
+    {
+      "file": "2902-9006-0005.flac",
+      "method": "resample-aug",
+      "reference": "JULIAN'S LAST ATTEMPT TO RESTORE PAGANISM BY IMPERIAL INFLUENCE HAD ONLY PROVED THAT THE OLD FAITH HAD LOST ALL HOLD UPON THE HEARTS OF THE MASSES AT HIS DEATH THE GREAT TIDE WAVE OF NEW OPINION ROLLED ON UNCHECKED AND THE RULERS OF EARTH WERE FAIN TO SWIM WITH THE STREAM TO ACCEPT IN WORDS AT LEAST THE CHURCH'S LAWS AS THEIRS TO ACKNOWLEDGE A KING OF KINGS TO WHOM EVEN THEY OWED HOMAGE AND OBEDIENCE AND TO CALL THEIR OWN SLAVES THEIR POORER BRETHREN AND OFTEN TOO THEIR SPIRITUAL SUPERIORS",
+      "transcript": " Julian's last attempt to restore paganism by imperialism had only per with the old faith, lost all holy upon the hearts of the nice, and his death had great tied way of new opinion rolled on unchecked, and the rulers of her were famed to swim with the extremely, to accept the words of him, the church's laws is there. To acknowledge a king of kings to whom even they owed homage to the union, and to call their own slaves their poorer brethren, their experience. I'm going to make a video.",
+      "edits": 30,
+      "reference_words": 91,
+      "stoi": 0.8801907724719286
+    },
+    {
+      "file": "2902-9006-0017.flac",
+      "method": "clean",
+      "reference": "CLIMATE BAD EXAMPLE AND THE LUXURY OF POWER DEGRADED THEM IN ONE CENTURY INTO A RACE OF HELPLESS AND DEBAUCHED SLAVE HOLDERS DOOMED TO UTTER EXTERMINATION BEFORE THE SEMI GOTHIC ARMIES OF BELISARIUS AND WITH THEM VANISHED THE LAST CHANCE THAT THE GOTHIC RACES WOULD EXERCISE ON THE EASTERN WORLD THE SAME STERN YET WHOLESOME DISCIPLINE UNDER WHICH THE WESTERN HAD BEEN RESTORED TO LIFE",
+      "transcript": " Climate, bad example, and the luxury of power degraded them in one century into a race of helpless and debauched slaveholders, doomed to utter extermination before the semi-gothic armies of Belisarius. And with them vanished the last chance that the gothic races would exercise on the eastern world the same stern yet wholesome discipline under which the Western had been restored to life.",
+      "edits": 2,
+      "reference_words": 65,
+      "stoi": 1.0
+    },
+    {
+      "file": "2902-9006-0017.flac",
+      "method": "exp-tv",
+      "reference": "CLIMATE BAD EXAMPLE AND THE LUXURY OF POWER DEGRADED THEM IN ONE CENTURY INTO A RACE OF HELPLESS AND DEBAUCHED SLAVE HOLDERS DOOMED TO UTTER EXTERMINATION BEFORE THE SEMI GOTHIC ARMIES OF BELISARIUS AND WITH THEM VANISHED THE LAST CHANCE THAT THE GOTHIC RACES WOULD EXERCISE ON THE EASTERN WORLD THE SAME STERN YET WHOLESOME DISCIPLINE UNDER WHICH THE WESTERN HAD BEEN RESTORED TO LIFE",
+      "transcript": " Climate, bad example, and the luxury of power degraded them in one century to erase a helpless and debauched slave holders. Dumed to utter extermination who for the semi-gothic armies in Belisarius, and with them vanished the last chance that the gothic races would exercise on the eastern world the same stern yet wholesome discipline under which the Western had been restored to life.",
+      "edits": 8,
+      "reference_words": 65,
+      "stoi": 0.9183224083796173
+    },
+    {
+      "file": "2902-9006-0017.flac",
+      "method": "l2",
+      "reference": "CLIMATE BAD EXAMPLE AND THE LUXURY OF POWER DEGRADED THEM IN ONE CENTURY INTO A RACE OF HELPLESS AND DEBAUCHED SLAVE HOLDERS DOOMED TO UTTER EXTERMINATION BEFORE THE SEMI GOTHIC ARMIES OF BELISARIUS AND WITH THEM VANISHED THE LAST CHANCE THAT THE GOTHIC RACES WOULD EXERCISE ON THE EASTERN WORLD THE SAME STERN YET WHOLESOME DISCIPLINE UNDER WHICH THE WESTERN HAD BEEN RESTORED TO LIFE",
+      "transcript": " Climate, bad example, and the luxury of power degraded them in one century to a race of helpless and be botched slave holders. Dumed to utter extermination with what the semi-gothic armies of Belto-Sarius, and with them vanished the last chance that the gothic races would exercise on the eastern world the same stern yet wholesome discipline under which the Western had been restored to life.",
+      "edits": 8,
+      "reference_words": 65,
+      "stoi": 0.9171893483316744
+    },
+    {
+      "file": "2902-9006-0017.flac",
+      "method": "resample-aug",
+      "reference": "CLIMATE BAD EXAMPLE AND THE LUXURY OF POWER DEGRADED THEM IN ONE CENTURY INTO A RACE OF HELPLESS AND DEBAUCHED SLAVE HOLDERS DOOMED TO UTTER EXTERMINATION BEFORE THE SEMI GOTHIC ARMIES OF BELISARIUS AND WITH THEM VANISHED THE LAST CHANCE THAT THE GOTHIC RACES WOULD EXERCISE ON THE EASTERN WORLD THE SAME STERN YET WHOLESOME DISCIPLINE UNDER WHICH THE WESTERN HAD BEEN RESTORED TO LIFE",
+      "transcript": " Climate, bad example, the luxury of power degraded them in one century, where race of helplessly he bought his slave home. Doings to utter extermination who have the same Gothic armies in Belocarius, and with them vanished, the last chance that the Gothic races he would exercise in the Eastern world, the same stern we have wholesome discipline under which the Western have him restored to lie.",
+      "edits": 21,
+      "reference_words": 65,
+      "stoi": 0.9103834315896088
+    },
+    {
+      "file": "2902-9008-0016.flac",
+      "method": "clean",
+      "reference": "AND WHY SHOULD THAT DISTURB ME LET HIM ENTER",
+      "transcript": " And why should that disturb me? Let him enter.",
+      "edits": 0,
+      "reference_words": 9,
+      "stoi": 1.0
+    },
+    {
+      "file": "2902-9008-0016.flac",
+      "method": "exp-tv",
+      "reference": "AND WHY SHOULD THAT DISTURB ME LET HIM ENTER",
+      "transcript": " Why should that disturb?",
+      "edits": 5,
+      "reference_words": 9,
+      "stoi": 0.8990459647147556
+    },
+    {
+      "file": "2902-9008-0016.flac",
+      "method": "l2",
+      "reference": "AND WHY SHOULD THAT DISTURB ME LET HIM ENTER",
+      "transcript": " Why should that disturb?",
+      "edits": 5,
+      "reference_words": 9,
+      "stoi": 0.8944976547086071
+    },
+    {
+      "file": "2902-9008-0016.flac",
+      "method": "resample-aug",
+      "reference": "AND WHY SHOULD THAT DISTURB ME LET HIM ENTER",
+      "transcript": " I'm going to watch him after the stern.",
+      "edits": 9,
+      "reference_words": 9,
+      "stoi": 0.8864344738504147
+    },
+    {
+      "file": "2902-9008-0001.flac",
+      "method": "clean",
+      "reference": "THE ROOM HAD NEITHER CARPET NOR FIREPLACE AND THE ONLY MOVABLES IN IT WERE A SOFA BED A TABLE AND AN ARM CHAIR ALL OF SUCH DELICATE AND GRACEFUL FORMS AS MAY BE SEEN ON ANCIENT VASES OF A FAR EARLIER PERIOD THAN THAT WHEREOF WE WRITE",
+      "transcript": " The room had neither carpet nor fireplace, and the only moveables in it were a sofa bed, a table, and an armchair. All of such delicate and graceful forms as may be seen on ancient vases of a far earlier period than that where of we write.",
+      "edits": 5,
+      "reference_words": 47,
+      "stoi": 1.0
+    },
+    {
+      "file": "2902-9008-0001.flac",
+      "method": "exp-tv",
+      "reference": "THE ROOM HAD NEITHER CARPET NOR FIREPLACE AND THE ONLY MOVABLES IN IT WERE A SOFA BED A TABLE AND AN ARM CHAIR ALL OF SUCH DELICATE AND GRACEFUL FORMS AS MAY BE SEEN ON ANCIENT VASES OF A FAR EARLIER PERIOD THAN THAT WHEREOF WE WRITE",
+      "transcript": " The room had neither carpet nor fireplace, and the only mules in it were a self-adent, a table and an armchair. All of such delicate and graceful sounds as may be seen on ancient vases of a far earlier period than that were of who we write.",
+      "edits": 9,
+      "reference_words": 47,
+      "stoi": 0.858451238110815
+    },
+    {
+      "file": "2902-9008-0001.flac",
+      "method": "l2",
+      "reference": "THE ROOM HAD NEITHER CARPET NOR FIREPLACE AND THE ONLY MOVABLES IN IT WERE A SOFA BED A TABLE AND AN ARM CHAIR ALL OF SUCH DELICATE AND GRACEFUL FORMS AS MAY BE SEEN ON ANCIENT VASES OF A FAR EARLIER PERIOD THAN THAT WHEREOF WE WRITE",
+      "transcript": " The room had neither carpet nor fire and the only little ghost emit were a sofa bed, a table and an armchair. All of such delicate and graceful as may be seen on ancient bodies that are early with period but not where I would write.",
+      "edits": 17,
+      "reference_words": 47,
+      "stoi": 0.8552378634603617
+    },
+    {
+      "file": "2902-9008-0001.flac",
+      "method": "resample-aug",
+      "reference": "THE ROOM HAD NEITHER CARPET NOR FIREPLACE AND THE ONLY MOVABLES IN IT WERE A SOFA BED A TABLE AND AN ARM CHAIR ALL OF SUCH DELICATE AND GRACEFUL FORMS AS MAY BE SEEN ON ANCIENT VASES OF A FAR EARLIER PERIOD THAN THAT WHEREOF WE WRITE",
+      "transcript": " We have neither carpet nor fire. And we only move with it. We are so heavy. At table, we have no chance. All of such delicate and graceful memories as they may be seen on ancient volumes of a bar early or period. And that's where we will be right.",
+      "edits": 28,
+      "reference_words": 47,
+      "stoi": 0.8505624532190693
+    },
+    {
+      "file": "2902-9008-0003.flac",
+      "method": "clean",
+      "reference": "SHE HAS LIFTED HER EYES OFF HER MANUSCRIPT SHE IS LOOKING OUT WITH KINDLING COUNTENANCE OVER THE GARDENS OF THE MUSEUM HER RIPE CURLING GREEK LIPS SUCH AS WE NEVER SEE NOW EVEN AMONG HER OWN WIVES AND SISTERS OPEN",
+      "transcript": " She has lifted her eyes off her manuscript. She is looking out with kindling countenance over the gardens of the museum. Her ripe curling Greek lips, such as we never see now, even among her own wives and sisters, open.",
+      "edits": 0,
+      "reference_words": 40,
+      "stoi": 1.0
+    },
+    {
+      "file": "2902-9008-0003.flac",
+      "method": "exp-tv",
+      "reference": "SHE HAS LIFTED HER EYES OFF HER MANUSCRIPT SHE IS LOOKING OUT WITH KINDLING COUNTENANCE OVER THE GARDENS OF THE MUSEUM HER RIPE CURLING GREEK LIPS SUCH AS WE NEVER SEE NOW EVEN AMONG HER OWN WIVES AND SISTERS OPEN",
+      "transcript": " She has left it her eyes off her manuscript. She is looking out with kiddly countenance over the gardens of the museum, the right curling Greek lips, such as we never see now, even among their own wives and sisters.",
+      "edits": 7,
+      "reference_words": 40,
+      "stoi": 0.8996600882335085
+    },
+    {
+      "file": "2902-9008-0003.flac",
+      "method": "l2",
+      "reference": "SHE HAS LIFTED HER EYES OFF HER MANUSCRIPT SHE IS LOOKING OUT WITH KINDLING COUNTENANCE OVER THE GARDENS OF THE MUSEUM HER RIPE CURLING GREEK LIPS SUCH AS WE NEVER SEE NOW EVEN AMONG HER OWN WIVES AND SISTERS OPEN",
+      "transcript": " She has left it her eyes off her mind. She is looking out with him with him with countenance on the guard when he's up to Museum. The right curling Greek lips, such as we never see now, even the month her own wives and sisters.",
+      "edits": 18,
+      "reference_words": 40,
+      "stoi": 0.899639723076988
+    },
+    {
+      "file": "2902-9008-0003.flac",
+      "method": "resample-aug",
+      "reference": "SHE HAS LIFTED HER EYES OFF HER MANUSCRIPT SHE IS LOOKING OUT WITH KINDLING COUNTENANCE OVER THE GARDENS OF THE MUSEUM HER RIPE CURLING GREEK LIPS SUCH AS WE NEVER SEE NOW EVEN AMONG HER OWN WIVES AND SISTERS OPEN",
+      "transcript": " She has lifted her eyes off her manuscript. She is looking out. She can't even countenance in the gardens of the museum. But right, curling green lips, such as you may never see me out. I'm even among her own wives and sisters.",
+      "edits": 13,
+      "reference_words": 40,
+      "stoi": 0.8879368323858187
+    },
+    {
+      "file": "3081-166546-0029.flac",
+      "method": "clean",
+      "reference": "THE SUGGESTION HE HAD LAUGHED AT WAS NOT SO ENTIRELY FOOLISH AS HE HAD BEEN PLEASED TO CONSIDER IT",
+      "transcript": " The suggestion he had laughed at was not so entirely foolish as he had been pleased to consider it.",
+      "edits": 0,
+      "reference_words": 19,
+      "stoi": 1.0
+    },
+    {
+      "file": "3081-166546-0029.flac",
+      "method": "exp-tv",
+      "reference": "THE SUGGESTION HE HAD LAUGHED AT WAS NOT SO ENTIRELY FOOLISH AS HE HAD BEEN PLEASED TO CONSIDER IT",
+      "transcript": " The suggestion he had laughed at was not so entirely foolish as he had been pleased to consider it.",
+      "edits": 0,
+      "reference_words": 19,
+      "stoi": 0.9135711831319359
+    },
+    {
+      "file": "3081-166546-0029.flac",
+      "method": "l2",
+      "reference": "THE SUGGESTION HE HAD LAUGHED AT WAS NOT SO ENTIRELY FOOLISH AS HE HAD BEEN PLEASED TO CONSIDER IT",
+      "transcript": " The suggestion he had laughed at was not so entirely foolish as he had been pleased to consider it.",
+      "edits": 0,
+      "reference_words": 19,
+      "stoi": 0.912111819338543
+    },
+    {
+      "file": "3081-166546-0029.flac",
+      "method": "resample-aug",
+      "reference": "THE SUGGESTION HE HAD LAUGHED AT WAS NOT SO ENTIRELY FOOLISH AS HE HAD BEEN PLEASED TO CONSIDER IT",
+      "transcript": " The suggestion he had laughed at was not so entirely foolish as he had been pleased to consider it.",
+      "edits": 0,
+      "reference_words": 19,
+      "stoi": 0.9066906726135444
+    },
+    {
+      "file": "3081-166546-0037.flac",
+      "method": "clean",
+      "reference": "THE OLD MAN'S EYES SHOT FIRE AND UNCONSCIOUSLY ONE FOOT SLIPPED TO THE FLOOR",
+      "transcript": " The old man's eyes shot fire and unconsciously one foot slipped to the floor.",
+      "edits": 0,
+      "reference_words": 14,
+      "stoi": 1.0
+    },
+    {
+      "file": "3081-166546-0037.flac",
+      "method": "exp-tv",
+      "reference": "THE OLD MAN'S EYES SHOT FIRE AND UNCONSCIOUSLY ONE FOOT SLIPPED TO THE FLOOR",
+      "transcript": " The old man's eyes shot fire and unconsciously one foot slipped to the floor.",
+      "edits": 0,
+      "reference_words": 14,
+      "stoi": 0.9079181789748942
+    },
+    {
+      "file": "3081-166546-0037.flac",
+      "method": "l2",
+      "reference": "THE OLD MAN'S EYES SHOT FIRE AND UNCONSCIOUSLY ONE FOOT SLIPPED TO THE FLOOR",
+      "transcript": " The old man's eyes shot fire and unconsciously one foot slipped to the floor.",
+      "edits": 0,
+      "reference_words": 14,
+      "stoi": 0.904270323666555
+    },
+    {
+      "file": "3081-166546-0037.flac",
+      "method": "resample-aug",
+      "reference": "THE OLD MAN'S EYES SHOT FIRE AND UNCONSCIOUSLY ONE FOOT SLIPPED TO THE FLOOR",
+      "transcript": " The old man's eyes shot fire and unconsciously one foot slipped to the floor.",
+      "edits": 0,
+      "reference_words": 14,
+      "stoi": 0.8964482407149145
+    },
+    {
+      "file": "3081-166546-0073.flac",
+      "method": "clean",
+      "reference": "YES",
+      "transcript": " Yes!",
+      "edits": 0,
+      "reference_words": 1,
+      "stoi": 1.0
+    },
+    {
+      "file": "3081-166546-0073.flac",
+      "method": "exp-tv",
+      "reference": "YES",
+      "transcript": " Yes.",
+      "edits": 0,
+      "reference_words": 1,
+      "stoi": 0.7919706028008902
+    },
+    {
+      "file": "3081-166546-0073.flac",
+      "method": "l2",
+      "reference": "YES",
+      "transcript": " Yes. Come on down.",
+      "edits": 3,
+      "reference_words": 1,
+      "stoi": 0.7725191503420847
+    },
+    {
+      "file": "3081-166546-0073.flac",
+      "method": "resample-aug",
+      "reference": "YES",
+      "transcript": " Yes. Yes.",
+      "edits": 1,
+      "reference_words": 1,
+      "stoi": 0.7739741791027749
+    },
+    {
+      "file": "3081-166546-0070.flac",
+      "method": "clean",
+      "reference": "I'LL WAIT HERE TILL YOU'RE READY EXPLAIN YOURSELF TO THE LADY TELL HER I'M AN OLD AND RHEUMATIC INVALID WHO HAS BEEN USED TO ASKING HIS OWN QUESTIONS",
+      "transcript": " I'll wait here till you're ready. Explain yourself to the lady. Tell her I'm an old and romantic invalid who has been used to asking his own questions.",
+      "edits": 1,
+      "reference_words": 28,
+      "stoi": 1.0
+    },
+    {
+      "file": "3081-166546-0070.flac",
+      "method": "exp-tv",
+      "reference": "I'LL WAIT HERE TILL YOU'RE READY EXPLAIN YOURSELF TO THE LADY TELL HER I'M AN OLD AND RHEUMATIC INVALID WHO HAS BEEN USED TO ASKING HIS OWN QUESTIONS",
+      "transcript": " I'll wait here until you're ready. Explain yourself to the lady. Tell her I'm an old and romantic invalid who has been used to asking his own questions.",
+      "edits": 2,
+      "reference_words": 28,
+      "stoi": 0.9060836492264429
+    },
+    {
+      "file": "3081-166546-0070.flac",
+      "method": "l2",
+      "reference": "I'LL WAIT HERE TILL YOU'RE READY EXPLAIN YOURSELF TO THE LADY TELL HER I'M AN OLD AND RHEUMATIC INVALID WHO HAS BEEN USED TO ASKING HIS OWN QUESTIONS",
+      "transcript": " I'll wait here till you're ready. Explain yourself to the lady. Tell her I'm an old and romantic invalid who has been used to asking his own questions.",
+      "edits": 1,
+      "reference_words": 28,
+      "stoi": 0.899658898592868
+    },
+    {
+      "file": "3081-166546-0070.flac",
+      "method": "resample-aug",
+      "reference": "I'LL WAIT HERE TILL YOU'RE READY EXPLAIN YOURSELF TO THE LADY TELL HER I'M AN OLD AND RHEUMATIC INVALID WHO HAS BEEN USED TO ASKING HIS OWN QUESTIONS",
+      "transcript": " I'll wait here till you're ready. Explain yourself to the lady. Tell her I'm an old and romantic invalid who has been used to asking his own questions.",
+      "edits": 1,
+      "reference_words": 28,
+      "stoi": 0.8990459261750711
+    },
+    {
+      "file": "3081-166546-0015.flac",
+      "method": "clean",
+      "reference": "I AM LOOKING AT HIM NOW",
+      "transcript": " I am looking at him now.",
+      "edits": 0,
+      "reference_words": 6,
+      "stoi": 1.0
+    },
+    {
+      "file": "3081-166546-0015.flac",
+      "method": "exp-tv",
+      "reference": "I AM LOOKING AT HIM NOW",
+      "transcript": " I am looking at him now.",
+      "edits": 0,
+      "reference_words": 6,
+      "stoi": 0.869392227643001
+    },
+    {
+      "file": "3081-166546-0015.flac",
+      "method": "l2",
+      "reference": "I AM LOOKING AT HIM NOW",
+      "transcript": " I am looking at you now.",
+      "edits": 1,
+      "reference_words": 6,
+      "stoi": 0.8728179410898169
+    },
+    {
+      "file": "3081-166546-0015.flac",
+      "method": "resample-aug",
+      "reference": "I AM LOOKING AT HIM NOW",
+      "transcript": " I am looking at him now.",
+      "edits": 0,
+      "reference_words": 6,
+      "stoi": 0.8729588883507758
+    },
+    {
+      "file": "1462-170145-0003.flac",
+      "method": "clean",
+      "reference": "OF COURSE I KNOW BARTLEY SHE SAID AT LAST THAT AFTER THIS YOU WON'T OWE ME THE LEAST CONSIDERATION BUT WE SAIL ON TUESDAY",
+      "transcript": " Of course, I know, Bartley,\" she said at last, that after this you won't owe me the least consideration. But we sail on Tuesday.",
+      "edits": 0,
+      "reference_words": 24,
+      "stoi": 1.0
+    },
+    {
+      "file": "1462-170145-0003.flac",
+      "method": "exp-tv",
+      "reference": "OF COURSE I KNOW BARTLEY SHE SAID AT LAST THAT AFTER THIS YOU WON'T OWE ME THE LEAST CONSIDERATION BUT WE SAIL ON TUESDAY",
+      "transcript": " Of course, I know, but after this, you don't need to lose consideration. But we sell on Tuesday.",
+      "edits": 12,
+      "reference_words": 24,
+      "stoi": 0.8748974262291783
+    },
+    {
+      "file": "1462-170145-0003.flac",
+      "method": "l2",
+      "reference": "OF COURSE I KNOW BARTLEY SHE SAID AT LAST THAT AFTER THIS YOU WON'T OWE ME THE LEAST CONSIDERATION BUT WE SAIL ON TUESDAY",
+      "transcript": " Of course, I know, but after this we will only release the information. But we'll see you later.",
+      "edits": 16,
+      "reference_words": 24,
+      "stoi": 0.8571416770864885
+    },
+    {
+      "file": "1462-170145-0003.flac",
+      "method": "resample-aug",
+      "reference": "OF COURSE I KNOW BARTLEY SHE SAID AT LAST THAT AFTER THIS YOU WON'T OWE ME THE LEAST CONSIDERATION BUT WE SAIL ON TUESDAY",
+      "transcript": " Of course, I know, but after this, we'll only be at least in the next generation. But we sail on, we'll be in the next generation.",
+      "edits": 20,
+      "reference_words": 24,
+      "stoi": 0.8564643058068082
+    },
+    {
+      "file": "1462-170145-0020.flac",
+      "method": "clean",
+      "reference": "YES I KNOW VERY WELL",
+      "transcript": " Yes, I know very well.",
+      "edits": 0,
+      "reference_words": 5,
+      "stoi": 1.0
+    },
+    {
+      "file": "1462-170145-0020.flac",
+      "method": "exp-tv",
+      "reference": "YES I KNOW VERY WELL",
+      "transcript": " Yes, I move very well.",
+      "edits": 1,
+      "reference_words": 5,
+      "stoi": 0.8979383729900984
+    },
+    {
+      "file": "1462-170145-0020.flac",
+      "method": "l2",
+      "reference": "YES I KNOW VERY WELL",
+      "transcript": " Yes, I know very well.",
+      "edits": 0,
+      "reference_words": 5,
+      "stoi": 0.8930948464004962
+    },
+    {
+      "file": "1462-170145-0020.flac",
+      "method": "resample-aug",
+      "reference": "YES I KNOW VERY WELL",
+      "transcript": " Yes, I know very well.",
+      "edits": 0,
+      "reference_words": 5,
+      "stoi": 0.890699032252902
+    },
+    {
+      "file": "1462-170142-0006.flac",
+      "method": "clean",
+      "reference": "SHE MERELY BRUSHED HIS CHEEK WITH HER LIPS AND PUT A HAND LIGHTLY AND JOYOUSLY ON EITHER SHOULDER",
+      "transcript": " She merely brushed his cheek with her lips and put a hand lightly and joyously on either shoulder.",
+      "edits": 0,
+      "reference_words": 18,
+      "stoi": 1.0
+    },
+    {
+      "file": "1462-170142-0006.flac",
+      "method": "exp-tv",
+      "reference": "SHE MERELY BRUSHED HIS CHEEK WITH HER LIPS AND PUT A HAND LIGHTLY AND JOYOUSLY ON EITHER SHOULDER",
+      "transcript": " She barely brushed his cheek with her lips and put her hands lightly, and joyous on the oobish shoulder.",
+      "edits": 6,
+      "reference_words": 18,
+      "stoi": 0.9196808949197561
+    },
+    {
+      "file": "1462-170142-0006.flac",
+      "method": "l2",
+      "reference": "SHE MERELY BRUSHED HIS CHEEK WITH HER LIPS AND PUT A HAND LIGHTLY AND JOYOUSLY ON EITHER SHOULDER",
+      "transcript": " She nearly brushed his cheek with her lips and put her hands like a joyous on the other shoulder.",
+      "edits": 8,
+      "reference_words": 18,
+      "stoi": 0.9100254882375406
+    },
+    {
+      "file": "1462-170142-0006.flac",
+      "method": "resample-aug",
+      "reference": "SHE MERELY BRUSHED HIS CHEEK WITH HER LIPS AND PUT A HAND LIGHTLY AND JOYOUSLY ON EITHER SHOULDER",
+      "transcript": " She barely brushed his cheek with her lips and put her hands like him. Enjoy it. I'm going to show her.",
+      "edits": 12,
+      "reference_words": 18,
+      "stoi": 0.9117818808271102
+    },
+    {
+      "file": "1462-170138-0021.flac",
+      "method": "clean",
+      "reference": "HE BOWED AS THE WARNING BELL RANG AND MAINHALL WHISPERED YOU KNOW LORD WESTMERE OF COURSE THE STOOPED MAN WITH THE LONG GRAY MUSTACHE TALKING TO LADY DOWLE",
+      "transcript": " He bowed as the warning bell rang, and Main Hall whispered, you know, Lord Westmair, of course, the stooped man with the long grey mustache talking to Lady Dowell.",
+      "edits": 5,
+      "reference_words": 28,
+      "stoi": 1.0
+    },
+    {
+      "file": "1462-170138-0021.flac",
+      "method": "exp-tv",
+      "reference": "HE BOWED AS THE WARNING BELL RANG AND MAINHALL WHISPERED YOU KNOW LORD WESTMERE OF COURSE THE STOOPED MAN WITH THE LONG GRAY MUSTACHE TALKING TO LADY DOWLE",
+      "transcript": " Too bad as the boarding bell rang, and main hall whispered, you know, Lord West Hill, of course, the steep man with the hong rang must have, talking to Lady Dall.",
+      "edits": 13,
+      "reference_words": 28,
+      "stoi": 0.9052822899020996
+    },
+    {
+      "file": "1462-170138-0021.flac",
+      "method": "l2",
+      "reference": "HE BOWED AS THE WARNING BELL RANG AND MAINHALL WHISPERED YOU KNOW LORD WESTMERE OF COURSE THE STOOPED MAN WITH THE LONG GRAY MUSTACHE TALKING TO LADY DOWLE",
+      "transcript": " And the main hall whisper, the main royal west, of course, of the Stupland with the long day and must have happened to lay with the hallowed.",
+      "edits": 25,
+      "reference_words": 28,
+      "stoi": 0.8949367131376956
+    },
+    {
+      "file": "1462-170138-0021.flac",
+      "method": "resample-aug",
+      "reference": "HE BOWED AS THE WARNING BELL RANG AND MAINHALL WHISPERED YOU KNOW LORD WESTMERE OF COURSE THE STOOPED MAN WITH THE LONG GRAY MUSTACHE TALKING TO LADY DOWLE",
+      "transcript": " You bowed as the warning of that rain. The main hall was burned. We know the northwest, of course. Just to demand with the long and very much that. Talk to them to lay them down.",
+      "edits": 25,
+      "reference_words": 28,
+      "stoi": 0.8933763235109379
+    },
+    {
+      "file": "1462-170142-0021.flac",
+      "method": "clean",
+      "reference": "COULD YOU COULD YOU SIT DOWN AND TALK ABOUT IT QUIETLY BARTLEY AS IF I WERE A FRIEND AND NOT SOME ONE WHO HAD TO BE DEFIED",
+      "transcript": " Could you sit down and talk about it quietly, partly, as if I were a friend and not someone who had to be defied?",
+      "edits": 5,
+      "reference_words": 27,
+      "stoi": 1.0
+    },
+    {
+      "file": "1462-170142-0021.flac",
+      "method": "exp-tv",
+      "reference": "COULD YOU COULD YOU SIT DOWN AND TALK ABOUT IT QUIETLY BARTLEY AS IF I WERE A FRIEND AND NOT SOME ONE WHO HAD TO BE DEFIED",
+      "transcript": " Could you sit down and talk about it quietly and partly? As if I were a friend and not someone who had to do the fire?",
+      "edits": 9,
+      "reference_words": 27,
+      "stoi": 0.9150426627890283
+    },
+    {
+      "file": "1462-170142-0021.flac",
+      "method": "l2",
+      "reference": "COULD YOU COULD YOU SIT DOWN AND TALK ABOUT IT QUIETLY BARTLEY AS IF I WERE A FRIEND AND NOT SOME ONE WHO HAD TO BE DEFIED",
+      "transcript": " Could you sit down and talk about it quietly and partly? As if I were a friend and not someone who had to do goodbye.",
+      "edits": 8,
+      "reference_words": 27,
+      "stoi": 0.9110372912072773
+    },
+    {
+      "file": "1462-170142-0021.flac",
+      "method": "resample-aug",
+      "reference": "COULD YOU COULD YOU SIT DOWN AND TALK ABOUT IT QUIETLY BARTLEY AS IF I WERE A FRIEND AND NOT SOME ONE WHO HAD TO BE DEFIED",
+      "transcript": " Could you sit down and talk about it quietly and farting? Is it if I were a friend? And not someone who had to be fired?",
+      "edits": 9,
+      "reference_words": 27,
+      "stoi": 0.9036269312743063
+    },
+    {
+      "file": "2035-147961-0031.flac",
+      "method": "clean",
+      "reference": "PETER CROUCHING IN THE FRONT SEAT SAW NOTHING",
+      "transcript": " Peter, crouching in the front seat saw nothing.",
+      "edits": 0,
+      "reference_words": 8,
+      "stoi": 1.0
+    },
+    {
+      "file": "2035-147961-0031.flac",
+      "method": "exp-tv",
+      "reference": "PETER CROUCHING IN THE FRONT SEAT SAW NOTHING",
+      "transcript": " Peter, crouching in the front feet, find nothing.",
+      "edits": 2,
+      "reference_words": 8,
+      "stoi": 0.9067607715855635
+    },
+    {
+      "file": "2035-147961-0031.flac",
+      "method": "l2",
+      "reference": "PETER CROUCHING IN THE FRONT SEAT SAW NOTHING",
+      "transcript": " Peter, crouching in the front, we find nothing.",
+      "edits": 2,
+      "reference_words": 8,
+      "stoi": 0.9136360826088425
+    },
+    {
+      "file": "2035-147961-0031.flac",
+      "method": "resample-aug",
+      "reference": "PETER CROUCHING IN THE FRONT SEAT SAW NOTHING",
+      "transcript": " Peter, crouching in the front and we'll sign up.",
+      "edits": 4,
+      "reference_words": 8,
+      "stoi": 0.9088310140877157
+    },
+    {
+      "file": "2035-147961-0011.flac",
+      "method": "clean",
+      "reference": "QUICKLY IT WAS COVERED WITH BRIGHT RED SPOTS I THOUGHT I HAD NEVER SEEN ANY BLOOD SO BRIGHT",
+      "transcript": " Quickly, it was covered with bright red spots. I thought I had never seen any blood so bright.",
+      "edits": 0,
+      "reference_words": 18,
+      "stoi": 1.0
+    },
+    {
+      "file": "2035-147961-0011.flac",
+      "method": "exp-tv",
+      "reference": "QUICKLY IT WAS COVERED WITH BRIGHT RED SPOTS I THOUGHT I HAD NEVER SEEN ANY BLOOD SO BRIGHT",
+      "transcript": " Quickly, it was covered with bright red spots. I thought I had never seen any blood so bright.",
+      "edits": 0,
+      "reference_words": 18,
+      "stoi": 0.941316811609456
+    },
+    {
+      "file": "2035-147961-0011.flac",
+      "method": "l2",
+      "reference": "QUICKLY IT WAS COVERED WITH BRIGHT RED SPOTS I THOUGHT I HAD NEVER SEEN ANY BLOOD SO BRIGHT",
+      "transcript": " Quickly, it was covered with bright red fog. I thought I had never seen and blood so bright.",
+      "edits": 2,
+      "reference_words": 18,
+      "stoi": 0.9416206333932032
+    },
+    {
+      "file": "2035-147961-0011.flac",
+      "method": "resample-aug",
+      "reference": "QUICKLY IT WAS COVERED WITH BRIGHT RED SPOTS I THOUGHT I HAD NEVER SEEN ANY BLOOD SO BRIGHT",
+      "transcript": " Quickly, it was covered with bright red spots. I thought I had never seen and blood so bright.",
+      "edits": 1,
+      "reference_words": 18,
+      "stoi": 0.9354478991288283
+    },
+    {
+      "file": "2035-147960-0006.flac",
+      "method": "clean",
+      "reference": "I KNOW I AM JUST AWFUL JIM I WAS SO SCARED",
+      "transcript": " I know I'm just awful Jim, I was so scared.",
+      "edits": 2,
+      "reference_words": 11,
+      "stoi": 1.0
+    },
+    {
+      "file": "2035-147960-0006.flac",
+      "method": "exp-tv",
+      "reference": "I KNOW I AM JUST AWFUL JIM I WAS SO SCARED",
+      "transcript": " I know him, awesome, Jim, I'm so scared.",
+      "edits": 6,
+      "reference_words": 11,
+      "stoi": 0.865116429461094
+    },
+    {
+      "file": "2035-147960-0006.flac",
+      "method": "l2",
+      "reference": "I KNOW I AM JUST AWFUL JIM I WAS SO SCARED",
+      "transcript": " I know I'm off-on-chain, I'm so scared.",
+      "edits": 7,
+      "reference_words": 11,
+      "stoi": 0.8908165514358697
+    },
+    {
+      "file": "2035-147960-0006.flac",
+      "method": "resample-aug",
+      "reference": "I KNOW I AM JUST AWFUL JIM I WAS SO SCARED",
+      "transcript": " I know I'm awful Jim I was so scared.",
+      "edits": 3,
+      "reference_words": 11,
+      "stoi": 0.8720340635012087
+    },
+    {
+      "file": "2035-147961-0036.flac",
+      "method": "clean",
+      "reference": "DURING THE AUCTION HE WENT ABOUT WITH HIS HEAD DOWN AND NEVER LIFTED HIS EYES",
+      "transcript": " During the auction, he went about with his head down and never lifted his eyes.",
+      "edits": 0,
+      "reference_words": 15,
+      "stoi": 1.0
+    },
+    {
+      "file": "2035-147961-0036.flac",
+      "method": "exp-tv",
+      "reference": "DURING THE AUCTION HE WENT ABOUT WITH HIS HEAD DOWN AND NEVER LIFTED HIS EYES",
+      "transcript": " During the auction, he went about with his head down and never looked at his eyes.",
+      "edits": 2,
+      "reference_words": 15,
+      "stoi": 0.9105274230818513
+    },
+    {
+      "file": "2035-147961-0036.flac",
+      "method": "l2",
+      "reference": "DURING THE AUCTION HE WENT ABOUT WITH HIS HEAD DOWN AND NEVER LIFTED HIS EYES",
+      "transcript": " During the auction, he went about with his head down and never looked at his eyes.",
+      "edits": 2,
+      "reference_words": 15,
+      "stoi": 0.9177775990354229
+    },
+    {
+      "file": "2035-147961-0036.flac",
+      "method": "resample-aug",
+      "reference": "DURING THE AUCTION HE WENT ABOUT WITH HIS HEAD DOWN AND NEVER LIFTED HIS EYES",
+      "transcript": " During the auction, he went about with his head down and never lifted his eyes.",
+      "edits": 0,
+      "reference_words": 15,
+      "stoi": 0.9013476283826096
+    },
+    {
+      "file": "2035-147960-0013.flac",
+      "method": "clean",
+      "reference": "OTTO FUCHS WAS THE FIRST ONE WE MET",
+      "transcript": " I don't focus was the first one we met.",
+      "edits": 3,
+      "reference_words": 8,
+      "stoi": 1.0
+    },
+    {
+      "file": "2035-147960-0013.flac",
+      "method": "exp-tv",
+      "reference": "OTTO FUCHS WAS THE FIRST ONE WE MET",
+      "transcript": " I don't focus with the first one we met.",
+      "edits": 4,
+      "reference_words": 8,
+      "stoi": 0.8915844474244644
+    },
+    {
+      "file": "2035-147960-0013.flac",
+      "method": "l2",
+      "reference": "OTTO FUCHS WAS THE FIRST ONE WE MET",
+      "transcript": " I don't focus on the first one we met.",
+      "edits": 4,
+      "reference_words": 8,
+      "stoi": 0.9098920120995794
+    },
+    {
+      "file": "2035-147960-0013.flac",
+      "method": "resample-aug",
+      "reference": "OTTO FUCHS WAS THE FIRST ONE WE MET",
+      "transcript": " I don't think this is the first one we met.",
+      "edits": 5,
+      "reference_words": 8,
+      "stoi": 0.8848125448242887
+    }
+  ]
+}

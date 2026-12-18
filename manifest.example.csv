@@ -1,0 +1,7 @@
+path,speaker,split
+data/train/alice_01.wav,alice,train
+data/train/alice_02.wav,alice,train
+data/enroll/bob_01.wav,bob,enroll
+data/enroll/carol_01.wav,carol,enroll
+data/test/bob_02.wav,bob,test
+data/test/carol_02.wav,carol,test

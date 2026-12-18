@@ -1,0 +1,32 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.34972667214460673,
+    "elapsed_seconds": 18.869864225387573,
+    "peak_memory_mb": 805.99267578125
+  },
+  {
+    "epoch": 2,
+    "loss": 0.24513575901898246,
+    "elapsed_seconds": 37.09020137786865,
+    "peak_memory_mb": 806.765625
+  },
+  {
+    "epoch": 3,
+    "loss": 0.23055310604783397,
+    "elapsed_seconds": 55.315733194351196,
+    "peak_memory_mb": 806.765625
+  },
+  {
+    "epoch": 4,
+    "loss": 0.22666175726335497,
+    "elapsed_seconds": 73.64588785171509,
+    "peak_memory_mb": 806.765625
+  },
+  {
+    "epoch": 5,
+    "loss": 0.21470723123444865,
+    "elapsed_seconds": 91.84472441673279,
+    "peak_memory_mb": 806.765625
+  }
+]

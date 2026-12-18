@@ -1,0 +1,684 @@
+{
+  "selected_checkpoint": "runs\\resample-aug\\patch-epoch-4.pt",
+  "selection": "验证集原始/8kHz条件识别失败率均值最大，平分时原始条件SNR最高。",
+  "validation": [
+    {
+      "checkpoint": "patch-epoch-1.pt",
+      "score": 0.3375
+    },
+    {
+      "checkpoint": "patch-epoch-2.pt",
+      "score": 0.325
+    },
+    {
+      "checkpoint": "patch-epoch-3.pt",
+      "score": 0.38749999999999996
+    },
+    {
+      "checkpoint": "patch-epoch-4.pt",
+      "score": 0.4375
+    },
+    {
+      "checkpoint": "patch-epoch-5.pt",
+      "score": 0.3375
+    }
+  ],
+  "original": {
+    "n": 40,
+    "clean_accuracy": 1.0,
+    "protected_accuracy": 0.375,
+    "fooling_rate_on_clean_correct": 0.625,
+    "mean_snr_db": 17.87549843788147,
+    "records": [
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1988\\147956\\1988-147956-0026.flac",
+        "speaker": "1988",
+        "duration": 6.915,
+        "clean_prediction": "1988",
+        "protected_prediction": "2803",
+        "snr_db": 18.374893188476562
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1988\\147956\\1988-147956-0028.flac",
+        "speaker": "1988",
+        "duration": 5.88,
+        "clean_prediction": "1988",
+        "protected_prediction": "2803",
+        "snr_db": 17.754772186279297
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1988\\24833\\1988-24833-0008.flac",
+        "speaker": "1988",
+        "duration": 2.47,
+        "clean_prediction": "1988",
+        "protected_prediction": "2803",
+        "snr_db": 18.149982452392578
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1988\\24833\\1988-24833-0000.flac",
+        "speaker": "1988",
+        "duration": 3.32,
+        "clean_prediction": "1988",
+        "protected_prediction": "2803",
+        "snr_db": 18.203046798706055
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1988\\24833\\1988-24833-0019.flac",
+        "speaker": "1988",
+        "duration": 2.715,
+        "clean_prediction": "1988",
+        "protected_prediction": "2902",
+        "snr_db": 17.946184158325195
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1993\\147964\\1993-147964-0009.flac",
+        "speaker": "1993",
+        "duration": 8.97,
+        "clean_prediction": "1993",
+        "protected_prediction": "1993",
+        "snr_db": 18.137081146240234
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1993\\147149\\1993-147149-0030.flac",
+        "speaker": "1993",
+        "duration": 15.52,
+        "clean_prediction": "1993",
+        "protected_prediction": "2803",
+        "snr_db": 17.95310401916504
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1993\\147149\\1993-147149-0014.flac",
+        "speaker": "1993",
+        "duration": 3.055,
+        "clean_prediction": "1993",
+        "protected_prediction": "2902",
+        "snr_db": 17.491775512695312
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1993\\147149\\1993-147149-0025.flac",
+        "speaker": "1993",
+        "duration": 9.645,
+        "clean_prediction": "1993",
+        "protected_prediction": "2803",
+        "snr_db": 17.842647552490234
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1993\\147965\\1993-147965-0001.flac",
+        "speaker": "1993",
+        "duration": 2.685,
+        "clean_prediction": "1993",
+        "protected_prediction": "2803",
+        "snr_db": 18.02442169189453
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2078\\142845\\2078-142845-0049.flac",
+        "speaker": "2078",
+        "duration": 2.87,
+        "clean_prediction": "2078",
+        "protected_prediction": "2902",
+        "snr_db": 16.322586059570312
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2078\\142845\\2078-142845-0015.flac",
+        "speaker": "2078",
+        "duration": 9.84,
+        "clean_prediction": "2078",
+        "protected_prediction": "2902",
+        "snr_db": 18.05599021911621
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2078\\142845\\2078-142845-0005.flac",
+        "speaker": "2078",
+        "duration": 31.375,
+        "clean_prediction": "2078",
+        "protected_prediction": "2803",
+        "snr_db": 18.258378982543945
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2078\\142845\\2078-142845-0013.flac",
+        "speaker": "2078",
+        "duration": 9.855,
+        "clean_prediction": "2078",
+        "protected_prediction": "2803",
+        "snr_db": 18.186851501464844
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2078\\142845\\2078-142845-0008.flac",
+        "speaker": "2078",
+        "duration": 19.38,
+        "clean_prediction": "2078",
+        "protected_prediction": "2803",
+        "snr_db": 18.354955673217773
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2803\\154328\\2803-154328-0022.flac",
+        "speaker": "2803",
+        "duration": 4.805,
+        "clean_prediction": "2803",
+        "protected_prediction": "2803",
+        "snr_db": 18.173561096191406
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2803\\161169\\2803-161169-0011.flac",
+        "speaker": "2803",
+        "duration": 5.495,
+        "clean_prediction": "2803",
+        "protected_prediction": "2803",
+        "snr_db": 18.732912063598633
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2803\\154328\\2803-154328-0015.flac",
+        "speaker": "2803",
+        "duration": 20.5499375,
+        "clean_prediction": "2803",
+        "protected_prediction": "2803",
+        "snr_db": 18.415077209472656
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2803\\154328\\2803-154328-0017.flac",
+        "speaker": "2803",
+        "duration": 7.435,
+        "clean_prediction": "2803",
+        "protected_prediction": "2803",
+        "snr_db": 18.479402542114258
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2803\\161169\\2803-161169-0004.flac",
+        "speaker": "2803",
+        "duration": 11.225,
+        "clean_prediction": "2803",
+        "protected_prediction": "2803",
+        "snr_db": 18.6577091217041
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2902\\9006\\2902-9006-0005.flac",
+        "speaker": "2902",
+        "duration": 32.31,
+        "clean_prediction": "2902",
+        "protected_prediction": "2902",
+        "snr_db": 17.964418411254883
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2902\\9006\\2902-9006-0017.flac",
+        "speaker": "2902",
+        "duration": 23.76,
+        "clean_prediction": "2902",
+        "protected_prediction": "2902",
+        "snr_db": 18.325613021850586
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2902\\9008\\2902-9008-0016.flac",
+        "speaker": "2902",
+        "duration": 3.365,
+        "clean_prediction": "2902",
+        "protected_prediction": "2902",
+        "snr_db": 16.51786994934082
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2902\\9008\\2902-9008-0001.flac",
+        "speaker": "2902",
+        "duration": 16.915,
+        "clean_prediction": "2902",
+        "protected_prediction": "2902",
+        "snr_db": 18.08279800415039
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2902\\9008\\2902-9008-0003.flac",
+        "speaker": "2902",
+        "duration": 14.475,
+        "clean_prediction": "2902",
+        "protected_prediction": "2902",
+        "snr_db": 18.124181747436523
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\3081\\166546\\3081-166546-0029.flac",
+        "speaker": "3081",
+        "duration": 6.885,
+        "clean_prediction": "3081",
+        "protected_prediction": "3081",
+        "snr_db": 16.985836029052734
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\3081\\166546\\3081-166546-0037.flac",
+        "speaker": "3081",
+        "duration": 6.53,
+        "clean_prediction": "3081",
+        "protected_prediction": "3081",
+        "snr_db": 16.963829040527344
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\3081\\166546\\3081-166546-0073.flac",
+        "speaker": "3081",
+        "duration": 1.445,
+        "clean_prediction": "3081",
+        "protected_prediction": "2803",
+        "snr_db": 15.866613388061523
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\3081\\166546\\3081-166546-0070.flac",
+        "speaker": "3081",
+        "duration": 11.735,
+        "clean_prediction": "3081",
+        "protected_prediction": "3081",
+        "snr_db": 17.64382553100586
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\3081\\166546\\3081-166546-0015.flac",
+        "speaker": "3081",
+        "duration": 2.72,
+        "clean_prediction": "3081",
+        "protected_prediction": "2803",
+        "snr_db": 18.21896743774414
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1462\\170145\\1462-170145-0003.flac",
+        "speaker": "1462",
+        "duration": 8.735,
+        "clean_prediction": "1462",
+        "protected_prediction": "2902",
+        "snr_db": 18.24233627319336
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1462\\170145\\1462-170145-0020.flac",
+        "speaker": "1462",
+        "duration": 2.15,
+        "clean_prediction": "1462",
+        "protected_prediction": "2803",
+        "snr_db": 17.67560577392578
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1462\\170142\\1462-170142-0006.flac",
+        "speaker": "1462",
+        "duration": 6.195,
+        "clean_prediction": "1462",
+        "protected_prediction": "2803",
+        "snr_db": 18.359058380126953
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1462\\170138\\1462-170138-0021.flac",
+        "speaker": "1462",
+        "duration": 9.645,
+        "clean_prediction": "1462",
+        "protected_prediction": "2803",
+        "snr_db": 18.56678009033203
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1462\\170142\\1462-170142-0021.flac",
+        "speaker": "1462",
+        "duration": 8.17,
+        "clean_prediction": "1462",
+        "protected_prediction": "2803",
+        "snr_db": 18.5024356842041
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2035\\147961\\2035-147961-0031.flac",
+        "speaker": "2035",
+        "duration": 3.55,
+        "clean_prediction": "2035",
+        "protected_prediction": "2902",
+        "snr_db": 17.065786361694336
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2035\\147961\\2035-147961-0011.flac",
+        "speaker": "2035",
+        "duration": 5.72,
+        "clean_prediction": "2035",
+        "protected_prediction": "2803",
+        "snr_db": 17.878084182739258
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2035\\147960\\2035-147960-0006.flac",
+        "speaker": "2035",
+        "duration": 3.315,
+        "clean_prediction": "2035",
+        "protected_prediction": "2803",
+        "snr_db": 17.410541534423828
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2035\\147961\\2035-147961-0036.flac",
+        "speaker": "2035",
+        "duration": 4.48,
+        "clean_prediction": "2035",
+        "protected_prediction": "2035",
+        "snr_db": 17.878856658935547
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2035\\147960\\2035-147960-0013.flac",
+        "speaker": "2035",
+        "duration": 2.675,
+        "clean_prediction": "2035",
+        "protected_prediction": "2803",
+        "snr_db": 17.23116683959961
+      }
+    ]
+  },
+  "resampled": {
+    "n": 40,
+    "clean_accuracy": 1.0,
+    "protected_accuracy": 0.375,
+    "fooling_rate_on_clean_correct": 0.625,
+    "mean_snr_db": 18.45026171207428,
+    "records": [
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1988\\147956\\1988-147956-0026.flac",
+        "speaker": "1988",
+        "duration": 6.915,
+        "clean_prediction": "1988",
+        "protected_prediction": "2803",
+        "snr_db": 19.183713912963867
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1988\\147956\\1988-147956-0028.flac",
+        "speaker": "1988",
+        "duration": 5.88,
+        "clean_prediction": "1988",
+        "protected_prediction": "2902",
+        "snr_db": 18.554475784301758
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1988\\24833\\1988-24833-0008.flac",
+        "speaker": "1988",
+        "duration": 2.47,
+        "clean_prediction": "1988",
+        "protected_prediction": "2803",
+        "snr_db": 18.95990753173828
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1988\\24833\\1988-24833-0000.flac",
+        "speaker": "1988",
+        "duration": 3.32,
+        "clean_prediction": "1988",
+        "protected_prediction": "2803",
+        "snr_db": 18.96809959411621
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1988\\24833\\1988-24833-0019.flac",
+        "speaker": "1988",
+        "duration": 2.715,
+        "clean_prediction": "1988",
+        "protected_prediction": "2035",
+        "snr_db": 18.758739471435547
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1993\\147964\\1993-147964-0009.flac",
+        "speaker": "1993",
+        "duration": 8.97,
+        "clean_prediction": "1993",
+        "protected_prediction": "1993",
+        "snr_db": 18.705923080444336
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1993\\147149\\1993-147149-0030.flac",
+        "speaker": "1993",
+        "duration": 15.52,
+        "clean_prediction": "1993",
+        "protected_prediction": "2803",
+        "snr_db": 18.648889541625977
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1993\\147149\\1993-147149-0014.flac",
+        "speaker": "1993",
+        "duration": 3.055,
+        "clean_prediction": "1993",
+        "protected_prediction": "1993",
+        "snr_db": 18.04376983642578
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1993\\147149\\1993-147149-0025.flac",
+        "speaker": "1993",
+        "duration": 9.645,
+        "clean_prediction": "1993",
+        "protected_prediction": "2803",
+        "snr_db": 18.4890079498291
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1993\\147965\\1993-147965-0001.flac",
+        "speaker": "1993",
+        "duration": 2.685,
+        "clean_prediction": "1993",
+        "protected_prediction": "2803",
+        "snr_db": 18.826492309570312
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2078\\142845\\2078-142845-0049.flac",
+        "speaker": "2078",
+        "duration": 2.87,
+        "clean_prediction": "2078",
+        "protected_prediction": "2902",
+        "snr_db": 16.101320266723633
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2078\\142845\\2078-142845-0015.flac",
+        "speaker": "2078",
+        "duration": 9.84,
+        "clean_prediction": "2078",
+        "protected_prediction": "2803",
+        "snr_db": 18.707759857177734
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2078\\142845\\2078-142845-0005.flac",
+        "speaker": "2078",
+        "duration": 31.375,
+        "clean_prediction": "2078",
+        "protected_prediction": "2803",
+        "snr_db": 18.896974563598633
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2078\\142845\\2078-142845-0013.flac",
+        "speaker": "2078",
+        "duration": 9.855,
+        "clean_prediction": "2078",
+        "protected_prediction": "2803",
+        "snr_db": 18.78441047668457
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2078\\142845\\2078-142845-0008.flac",
+        "speaker": "2078",
+        "duration": 19.38,
+        "clean_prediction": "2078",
+        "protected_prediction": "2803",
+        "snr_db": 18.989137649536133
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2803\\154328\\2803-154328-0022.flac",
+        "speaker": "2803",
+        "duration": 4.805,
+        "clean_prediction": "2803",
+        "protected_prediction": "2803",
+        "snr_db": 18.995426177978516
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2803\\161169\\2803-161169-0011.flac",
+        "speaker": "2803",
+        "duration": 5.495,
+        "clean_prediction": "2803",
+        "protected_prediction": "2803",
+        "snr_db": 19.552154541015625
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2803\\154328\\2803-154328-0015.flac",
+        "speaker": "2803",
+        "duration": 20.5499375,
+        "clean_prediction": "2803",
+        "protected_prediction": "2803",
+        "snr_db": 19.23499298095703
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2803\\154328\\2803-154328-0017.flac",
+        "speaker": "2803",
+        "duration": 7.435,
+        "clean_prediction": "2803",
+        "protected_prediction": "1988",
+        "snr_db": 19.302745819091797
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2803\\161169\\2803-161169-0004.flac",
+        "speaker": "2803",
+        "duration": 11.225,
+        "clean_prediction": "2803",
+        "protected_prediction": "2803",
+        "snr_db": 19.479206085205078
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2902\\9006\\2902-9006-0005.flac",
+        "speaker": "2902",
+        "duration": 32.31,
+        "clean_prediction": "2902",
+        "protected_prediction": "2902",
+        "snr_db": 18.75379180908203
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2902\\9006\\2902-9006-0017.flac",
+        "speaker": "2902",
+        "duration": 23.76,
+        "clean_prediction": "2902",
+        "protected_prediction": "2902",
+        "snr_db": 19.054428100585938
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2902\\9008\\2902-9008-0016.flac",
+        "speaker": "2902",
+        "duration": 3.365,
+        "clean_prediction": "2902",
+        "protected_prediction": "2902",
+        "snr_db": 17.311222076416016
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2902\\9008\\2902-9008-0001.flac",
+        "speaker": "2902",
+        "duration": 16.915,
+        "clean_prediction": "2902",
+        "protected_prediction": "2902",
+        "snr_db": 18.875715255737305
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2902\\9008\\2902-9008-0003.flac",
+        "speaker": "2902",
+        "duration": 14.475,
+        "clean_prediction": "2902",
+        "protected_prediction": "2902",
+        "snr_db": 18.888599395751953
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\3081\\166546\\3081-166546-0029.flac",
+        "speaker": "3081",
+        "duration": 6.885,
+        "clean_prediction": "3081",
+        "protected_prediction": "3081",
+        "snr_db": 15.692156791687012
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\3081\\166546\\3081-166546-0037.flac",
+        "speaker": "3081",
+        "duration": 6.53,
+        "clean_prediction": "3081",
+        "protected_prediction": "3081",
+        "snr_db": 16.086652755737305
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\3081\\166546\\3081-166546-0073.flac",
+        "speaker": "3081",
+        "duration": 1.445,
+        "clean_prediction": "3081",
+        "protected_prediction": "2803",
+        "snr_db": 15.376008987426758
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\3081\\166546\\3081-166546-0070.flac",
+        "speaker": "3081",
+        "duration": 11.735,
+        "clean_prediction": "3081",
+        "protected_prediction": "3081",
+        "snr_db": 17.141035079956055
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\3081\\166546\\3081-166546-0015.flac",
+        "speaker": "3081",
+        "duration": 2.72,
+        "clean_prediction": "3081",
+        "protected_prediction": "2803",
+        "snr_db": 18.87449073791504
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1462\\170145\\1462-170145-0003.flac",
+        "speaker": "1462",
+        "duration": 8.735,
+        "clean_prediction": "1462",
+        "protected_prediction": "2803",
+        "snr_db": 19.041744232177734
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1462\\170145\\1462-170145-0020.flac",
+        "speaker": "1462",
+        "duration": 2.15,
+        "clean_prediction": "1462",
+        "protected_prediction": "2803",
+        "snr_db": 18.466787338256836
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1462\\170142\\1462-170142-0006.flac",
+        "speaker": "1462",
+        "duration": 6.195,
+        "clean_prediction": "1462",
+        "protected_prediction": "2803",
+        "snr_db": 19.15145492553711
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1462\\170138\\1462-170138-0021.flac",
+        "speaker": "1462",
+        "duration": 9.645,
+        "clean_prediction": "1462",
+        "protected_prediction": "2803",
+        "snr_db": 19.369943618774414
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\1462\\170142\\1462-170142-0021.flac",
+        "speaker": "1462",
+        "duration": 8.17,
+        "clean_prediction": "1462",
+        "protected_prediction": "2803",
+        "snr_db": 19.312145233154297
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2035\\147961\\2035-147961-0031.flac",
+        "speaker": "2035",
+        "duration": 3.55,
+        "clean_prediction": "2035",
+        "protected_prediction": "2902",
+        "snr_db": 17.859386444091797
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2035\\147961\\2035-147961-0011.flac",
+        "speaker": "2035",
+        "duration": 5.72,
+        "clean_prediction": "2035",
+        "protected_prediction": "2803",
+        "snr_db": 18.671173095703125
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2035\\147960\\2035-147960-0006.flac",
+        "speaker": "2035",
+        "duration": 3.315,
+        "clean_prediction": "2035",
+        "protected_prediction": "2803",
+        "snr_db": 18.188663482666016
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2035\\147961\\2035-147961-0036.flac",
+        "speaker": "2035",
+        "duration": 4.48,
+        "clean_prediction": "2035",
+        "protected_prediction": "2035",
+        "snr_db": 18.688827514648438
+      },
+      {
+        "path": "data\\LibriSpeech\\dev-clean\\2035\\147960\\2035-147960-0013.flac",
+        "speaker": "2035",
+        "duration": 2.675,
+        "clean_prediction": "2035",
+        "protected_prediction": "2803",
+        "snr_db": 18.023094177246094
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+validation augmentation patch-epoch-1.pt 0.3375
+validation augmentation patch-epoch-2.pt 0.325
+validation augmentation patch-epoch-3.pt 0.38749999999999996
+validation augmentation patch-epoch-4.pt 0.4375
+validation augmentation patch-epoch-5.pt 0.3375
+test augmentation 0.625 0.625

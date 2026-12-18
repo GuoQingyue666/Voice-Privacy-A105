@@ -1,0 +1,9 @@
+data/
+work/
+.venv/
+__pycache__/
+.git/
+runs/uploads/
+cache/runtime/
+cache/ecapa/.cache/
+*.zip
