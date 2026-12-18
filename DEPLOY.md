@@ -10,36 +10,36 @@
 
 浏览器访问 http://127.0.0.1:8000 。默认使用CPU演示，不占用训练显卡。需要GPU时，在启动前设置 `$env:UAP_DEVICE='cuda'`。
 
-## 华为云部署方案（尚未实际部署）
+## 华为云 ECS 实测方案
 
-当前没有华为云控制台访问、实例地址或SSH认证信息。以下是可执行的部署材料，不是云端验收凭证。
-
-1. 选择Linux x86_64 ECS。先以4 vCPU / 8GB内存作为小流量演示的候选规格；这是起始建议，不是云端实测承诺。系统盘建议40GB以上，依赖安装和模型都需要空间。本项目训练已可在本地4060上完成，不必长期租GPU。
-2. 安装 Docker 和 curl，上传新版项目包并解压。保留 web、demo、cache/ecapa、runs 下的 JSON 和两套权重。不要上传原始训练语料或 Windows 虚拟环境。
-
-首次部署可在解压后的 voice-privacy 目录运行以下命令。它会构建容器、启动并检查三组真实预测和 WAV 下载。若已有同名容器或端口占用，请先核实原有服务。保留日志作为录屏依据。
+在 Ubuntu 22.04 x86_64 上以 root 登录，使用 4 核 8 GiB 实例。第一次部署用的是完整 V2 包，GitHub 源码版须先在项目根目录合并权重包。以下是便于复现的原生部署步骤。服务只监听回环地址。
 
 ```bash
-set -o pipefail
-bash deploy.sh 2>&1 | tee a105-deploy.log
-```
-3. 如果选择手动部署，可用以下命令替代上面的脚本。
-
-```sh
-docker build -t voice-privacy:a105 .
-docker run -d --name voice-privacy --restart unless-stopped -p 127.0.0.1:8000:8000 voice-privacy:a105
-curl http://127.0.0.1:8000/health
-```
-
-4. 初次验收可通过SSH隧道访问（将占位地址替换为实际实例地址）：
-
-```sh
-ssh -N -L 18000:127.0.0.1:8000 user@YOUR_ECS_IP
+apt-get update
+apt-get install -y python3-venv libsndfile1 libgomp1
+python3 verify_weights.py
+python3 -m venv .venv
+.venv/bin/python -m pip install -U pip
+.venv/bin/python -m pip install torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+.venv/bin/python -m pip install -r requirements-server.txt 'ruamel.yaml<0.19' 'numpy<2.3'
+.venv/bin/python -m pip check
+.venv/bin/python -m uvicorn server:app --host 127.0.0.1 --port 8000
 ```
 
-随后本地浏览器访问 http://127.0.0.1:18000 。这个端口与本机演示区分。若需要公网访问，请配置 HTTPS 和访问控制。
+完整包若没有 verify_weights.py，使用压缩包校验值。前台复现时保持终端开启。已经部署好的 ECS 由 systemd 管理，无需重复运行上面的安装命令。在新开的 Windows 终端执行下列命令，把 YOUR_ECS_IP 换成公网 IP。
 
-5. 上传公开示例，确认处理、播放、下载和实验表都正常；保存实例信息、部署日志和真实验收截图。
+```powershell
+ssh -L 127.0.0.1:18000:127.0.0.1:8000 root@YOUR_ECS_IP
+```
+
+浏览器访问 http://127.0.0.1:18000 。本次 ECS 实例可使用下列命令展示运行状态和实时日志。
+
+```bash
+systemctl is-active a105-voice-v2
+journalctl -u a105-voice-v2 -f -n 5
+```
+
+独立复现实例可在项目目录执行 .venv/bin/python tests/test_service.py。Dockerfile 为备选方案，本次 Docker Hub 拉取超时，未验证容器构建。
 
 ## 接入课程前端的API
 
