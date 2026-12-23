@@ -6,7 +6,7 @@
 
 ## 下载权重
 
-权重包 `A105-weights-v2.zip` 单独提供，新的下载地址待更新。
+[从百度网盘下载 A105-weights-v2.zip](https://pan.baidu.com/s/1_0xQPEiXDLW3zlAb6Idx0w?pwd=4qyy)　提取码 `4qyy`
 
 压缩包 SHA-256 为 `c4ce0640d1a67c5837fd9c2f54530a9619a632ea3a86dbeafa0fefbdfd75d2d2`。
 
